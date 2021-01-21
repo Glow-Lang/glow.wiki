@@ -1,5 +1,3 @@
-**Glow UI Roadmap**
-
 **End-User UI**
 
 ***Sending tokens from A to B***
