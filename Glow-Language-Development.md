@@ -1,5 +1,7 @@
 ****Components****
 
+https://github.com/AlacrisIO/alacrity/blob/master/docs/bootstrap.md
+
 _Eth Runtime_
 
 _Language Syntax_
