@@ -17,4 +17,6 @@ Future: fully encrypt the private key file and:
 - [ ] Write an "app" for Trezor so we can safe manage transient keys
 - [ ] Write more apps for smaller hardware wallets
 
-Future: once we have a good story to encrypt the private key file, also encrypt the "public" database (the one with *less* sensitive data). NB: we already recommend users to use full-disk encryption.
+Also Future:
+- [ ] once we have a good story to encrypt the private key file, also encrypt the "public" database (the one with *less* sensitive data). NB: we already recommend users to use full-disk encryption.
+- [ ] Once we support QubesOS, support a runtime reflection mechanism so that cross-zone copy/pastes may have to be validated TWICE: once to authorize their leaving their origin zone, ones to authorize their making way into the destination zone.
