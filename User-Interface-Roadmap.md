@@ -3,12 +3,15 @@
 ***Sending tokens from A to B***
 
 This is the simplest “dApp”
-- (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
-- (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
-- (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
-- (Future) In a single verifiable step, send a basket of tokens across multiple networks.
+- [ ] (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
+- [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
+- [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
+- [ ] (Future) In a single verifiable step, send a basket of tokens across multiple networks.
 
 ***Managing identities***
+See [[Wallet Roadmap]]
+ - Chat integration
+ - Market integration
 
 A wallet is pointless if addresses are unintelligible gibberish that you can never be sure is quite right. Instead, we want to present identities in a human-intelligible way.
 - (2021-03) Identities as first-class UI-manipulatable objects. [5d]
@@ -81,5 +84,3 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - (Future) Deploy on production network
 - (Future) Syntax highlighting
 - (Future) Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
-
-Total scheduled: 34d of work * 3.14 to account for issues is 106d -- that’s already 5m of work!
