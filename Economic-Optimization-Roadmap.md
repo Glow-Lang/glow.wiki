@@ -1,0 +1,4 @@
+- [ ] Gas cost optimization
+- [ ] Gas price models
+- [ ] Auction strategies
+- [ ] Liquidity routing
