@@ -9,7 +9,7 @@ This is the simplest “DApp”:
 
 ### Managing identities
 
-- See [[Wallet Roadmap]]
+- [[Wallet Roadmap]]
 
 ### Simple DApps
 
