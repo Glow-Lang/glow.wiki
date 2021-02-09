@@ -1,6 +1,6 @@
 ### Sending tokens from A to B
 
-This is the simplest “dApp”:
+This is the simplest “DApp”:
 
 - [ ] (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
 - [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
