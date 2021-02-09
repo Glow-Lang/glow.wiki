@@ -18,6 +18,11 @@
 - [ ] Prevent bad behavior from reentrancy.
 - [ ] Ensure that transactions are guarded by the proper access control
 - [ ] Atomicity of compound transactions
+- [ ] Balance preservation
+- [ ] Liquidity: you can always take your money away.
+- [ ] Fairness: all contract participants have the opportunity to participate
+- [ ] Cheat-resistance
+- [ ] Stability of a stable checking. Not resistant to someone who can predict future fluctuations.
 
 ### Low-level properties better than competition
 - [ ] Compute worst case execution times, gas expenses.
