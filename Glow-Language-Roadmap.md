@@ -1,20 +1,7 @@
 ****Components****
 
-* [Improvements to the language itself](Language Features Roadmap)
-  - Upward Layers of Abstraction
-  - Support for Multiple Assets
-  - Type System
-  - Support for Multiple Parties
-  - Non-linearity in Control Flow
-
-* [User Interface](User Interface Roadmap)
-  - Basic entities
-  - Address Book
-  - Data Tagging and Tag Contexts
-  - Chat integration
-  - Market integration
-  - Wallet integration
-
+* [Language Features Roadmap](Language Features Roadmap)
+* [User Interface Roadmap](User Interface Roadmap)
 * [Runtime Infrastructure](Runtime Roadmap)
   - Downward Layers of Implementations
   - Persistence
