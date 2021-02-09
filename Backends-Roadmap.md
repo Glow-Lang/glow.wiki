@@ -6,12 +6,6 @@ Support multiple blockchains:
 ### Plutus
   - [x] Cardano
 
-### Michelson
-  - [ ] Tezos
-
-### Pact
-  - [ ] Kadena
-
 ### Bitcoin Script
   - [ ] Bitcoin
   - [ ] Bitcoin Cash
@@ -25,6 +19,12 @@ Support multiple blockchains:
 ### WebAsm
   - [ ] PolkaDot
   - [ ] Fluence
+
+### Michelson
+  - [ ] Tezos
+
+### Pact
+  - [ ] Kadena
 
 ### Scilla
   - [ ] Zilliqa
