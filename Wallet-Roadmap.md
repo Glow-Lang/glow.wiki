@@ -1,10 +1,20 @@
-We need to add support for a wallet inside Glow:
+We want to integrate with existing software and hardware wallets to securely keep keys. (Future: or else provide a significantly better alternative).
 
-- [ ] Design private vs public key rings schemas
-- [ ] Add CLI to add/remove/edit/tag public key information(?)
-- [ ] Add CLI to add/remove/generate/list/edit private keys (stored as secret data, identified by public address and/or public key identifier). Use `clobber-file salt: #t` to update the JSON file. In the future: encrypt it all, and/or encrypt its individual entries?
+A wallet is pointless if addresses are unintelligible gibberish that you can never be sure is quite right. Instead, we want to present identities in a human-intelligible way.
+
+Scheduled:
+- [ ] (2021-02) Design private vs public key rings schemas
+- [ ] (2021-02) Add CLI to add/remove/edit/tag public key information(?)
+- [ ] (2021-02)  Add CLI to add/remove/generate/list/edit private keys (stored as secret data, identified by public address and/or public key identifier). Use `clobber-file salt: #t` to update the JSON file.
+- [ ] (2021-03) Identities as first-class UI-manipulatable objects. [5d]
+  - There is a Rolodex, “contact set” of known identities.
+  - Some identities we control: we have known private keys (or we trust some other device we control to have access to them).
+  - Identities have hierarchical subidentities.
+- [ ] (2021-03) All changes logged in a local monotonic journal. [3d]
+
 
 Future: fully encrypt the private key file and:
+- [ ] Encrypt individual entries, not just the whole key file
 - [ ] Prompt user for password at start of interactions
 - [ ] Integrate with gpg-agent and/or ssh-agent
 - [ ] Support whatever linux desktop standards there are for wallets
@@ -22,12 +32,6 @@ Also Future:
 - [ ] Once we support QubesOS, support a runtime reflection mechanism so that cross-zone copy/pastes may have to be validated TWICE: once to authorize their leaving their origin zone, ones to authorize their making way into the destination zone.
 
 
-A wallet is pointless if addresses are unintelligible gibberish that you can never be sure is quite right. Instead, we want to present identities in a human-intelligible way.
-- (2021-03) Identities as first-class UI-manipulatable objects. [5d]
-  - There is a Rolodex, “contact set” of known identities.
-  - Some identities we control: we have known private keys (or we trust some other device we control to have access to them).
-  - Identities have hierarchical subidentities.
-- (2021-03) All changes logged in a local monotonic journal. [3d]
 - (Future) Make that journal into a queryable database.
 - (Future) UI for managing tagged context
   - Every identity has tags, that determine in what contexts to use them.
@@ -66,4 +70,3 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
   - Active Directory
   - LDAP, etc.
 - (Future) Managing multi-signature contracts in terms of the identities that partake.
-
