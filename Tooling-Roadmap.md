@@ -8,7 +8,7 @@ Can developers observe their programs, identify issues, fix issues during develo
 Can operators fix issues in Production?
 
 ### DApp Upgradability
-Can we smoothly upgrade a DApp to enable new features or security fixes, without losing users and their value in the process?
+Can we smoothly upgrade a DApp to enable new features or security fixes, without losing assets or users in the process?
 
 ### Chaos Engineering
 Can we constantly attack ourselves so we know our code is robust against attacks?
