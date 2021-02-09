@@ -13,6 +13,11 @@
 - [ ] No gas attack wherein someone can increase gas costs for others.
 - [ ] Verify high-level state machine semantics is preserved at the low-level (Full abstraction?).
 - [ ] Verify that interactions always terminate.
+- [ ] Verify that libraries can't be deleted.
+- [ ] Prevent cyclic dependencies between transactions.
+- [ ] Prevent bad behavior from reentrancy.
+- [ ] Ensure that transactions are guarded by the proper access control
+- [ ] Atomicity of compound transactions
 
 ### Low-level properties better than competition
 - [ ] Compute worst case execution times, gas expenses.
