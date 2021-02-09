@@ -1,43 +1,41 @@
-**End-User UI**
+### Sending tokens from A to B
 
-***Sending tokens from A to B***
+This is the simplest “dApp”:
 
-This is the simplest “dApp”
 - [ ] (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
 - [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
 - [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
 - [ ] (Future) In a single verifiable step, send a basket of tokens across multiple networks.
 
-***Managing identities***
+### Managing identities
 
 See [[Wallet Roadmap]]
 
- - Chat integration
- - Market integration
+### Simple DApps
 
-***Simple DApps***
-
-- (2021-04) UI for the buy_sig contract [2d]
+- [ ] (2021-04) UI for the buy_sig contract [2d]
   - Select address from
   - copy/paste or drag-n-drop the document to be signed
-- (2021-04) UI for the rps contract [3d]
+- [ ] (2021-04) UI for the rps contract [3d]
   - Applications that require multiple steps of interaction, would typically request from the wallet that it should grant the application layer the funds necessary to cover the interaction plus its estimated worst-case gas, so that users don’t have to sign multiple messages in a timely manner. Unless the user wants to be involved in every step.
   - The user is alerted in case funds are insufficient e.g. because the price of gas shot up.
-- (2021-04) UI for a basket swap contract [2d]
+- [ ] (2021-04) UI for a basket swap contract [2d]
   - I sell you this basket of tokens, you sell me that basket of tokens. Atomic transaction.
-- (2021-05) API for writing UIs to Glow DApps [5d]
+- [ ] (Future) Chat integration
+- [ ] (Future) Market integration
+
+### Developer Interface
+
+- [ ] (2021-05) API for writing UIs to Glow DApps [5d]
   - The network interaction is specified using Glow
   - The UI is written in Scheme or JS
-
-***Developer Interface***
-
-- (2021-05) Gerbil Scheme REPL based on https://gambitscheme.org/try on which to run interactions [5d]
-- (2021-06) Text Editor plus buttons/forms for actions: [2d]
+- [ ] (2021-05) Gerbil Scheme REPL based on https://gambitscheme.org/try on which to run interactions [5d]
+- [ ] (2021-06) Text Editor plus buttons/forms for actions: [2d]
   - Save / Load
   - Compile
-- (Future) Run formal verification tools
-- (Future) Run tests
+- [ ] (Future) Run formal verification tools
+- [ ] (Future) Run tests
   - Deploy on test network (with parameters / interaction from UI)
-- (Future) Deploy on production network
-- (Future) Syntax highlighting
-- (Future) Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
+- [ ] (Future) Deploy on production network
+- [ ] (Future) Syntax highlighting
+- [ ] (Future) Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
