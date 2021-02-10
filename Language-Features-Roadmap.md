@@ -28,6 +28,9 @@ Type System:
 - [ ] Abstract asset types
 - [ ] Higher-order module
 - [ ] Implicits or Typeclasses
+- [ ] Be able to type the Prototype Object System
+- [ ] Be able to type our Scheme runtime
+- [ ] Be able to type our Scheme compile-time
 
 Flow control:
 - [x] One party *must* act, i.e. chooses whether to act or timeout.
