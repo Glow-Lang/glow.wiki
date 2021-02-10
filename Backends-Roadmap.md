@@ -34,6 +34,6 @@ Support multiple blockchains:
 
 ### More?
   - [ ] [Hedera Hashgraph](https://hedera.com/services)? EVM?
-
+  - [ ] EOS
 
 
