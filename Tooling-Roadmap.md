@@ -1,3 +1,7 @@
+### Building
+- [x] Build deterministically via Nix
+- [ ] Fix gxpkg for interactive manual build [G#590](https://github.com/vyzo/gerbil/issues/590)
+
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
 - [x] Continuous testing and delivery.
