@@ -1,5 +1,9 @@
 We are taking notes as to where our competition is and how we differ from them. Our notes may be out-of-date, and we are not specialists in their products, so take these notes with a grain of salt, and please help us improve them with your feedback.
 
+
+### Smart Contract Languages
+TODO: Turn that into a table with some quick capabilities/scores?
+
 - [ABCI](%7cCompetition%3a ABCI) from Cosmos
 - [Abridged](%7cCompetition%3a Abridged) from Abridged
 - [AccordProject](%7cCompetition%3a AccordProject) from HyperLedger
@@ -8,6 +12,7 @@ We are taking notes as to where our competition is and how we differ from them. 
 - [Actus](%7cCompetition%3a Actus) from Actus
 - [Archetype](%7cCompetition%3a Archetype) from Archetype
 - [AxLang](%7cCompetition%3a AxLang) from Axoni
+- [Aztec](%7cCompetition%3a Aztec) from Aztec
 - [cashscript](%7cCompetition%3a cashscript) from Bitcoin Cash
 - [Chialisp](%7cCompetition%3a Chialisp) from Chia
 - [Corda](%7cCompetition%3a Corda) from Corda
@@ -54,5 +59,4 @@ Quick dump:
 * https://www.csail.mit.edu/event/type-system-resource-bounds-type-preserving-compilation-and-its-application-ethereum-smart
 * https://arxiv.org/pdf/1812.08829.pdf
 * https://eprint.iacr.org/2018/416.pdf
-* https://www.aztecprotocol.com/
 * https://www.theblockcrypto.com/post/52004/look-there-where-emerging-use-cases-for-zkps-in-2019
