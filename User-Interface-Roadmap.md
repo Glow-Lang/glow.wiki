@@ -39,3 +39,4 @@ This is the simplest “DApp”:
 - [ ] (Future) Deploy on production network
 - [ ] (Future) Syntax highlighting
 - [ ] (Future) Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
+- [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
