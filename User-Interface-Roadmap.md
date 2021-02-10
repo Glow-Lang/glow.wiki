@@ -5,7 +5,7 @@ This is the simplest “DApp”:
 - [ ] (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
 - [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
 - [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
-- [ ] (Future) In a single verifiable step, send a basket of tokens across multiple networks.
+- [ ] In a single verifiable step, send a basket of tokens across multiple networks.
 
 ### Managing identities
 
@@ -21,8 +21,8 @@ This is the simplest “DApp”:
   - The user is alerted in case funds are insufficient e.g. because the price of gas shot up.
 - [ ] (2021-04) UI for a basket swap contract [2d]
   - I sell you this basket of tokens, you sell me that basket of tokens. Atomic transaction.
-- [ ] (Future) Chat integration
-- [ ] (Future) Market integration
+- [ ] Chat integration
+- [ ] Market integration
 
 ### Developer Interface
 
@@ -33,10 +33,10 @@ This is the simplest “DApp”:
 - [ ] (2021-06) Text Editor plus buttons/forms for actions: [2d]
   - Save / Load
   - Compile
-- [ ] (Future) Run formal verification tools
-- [ ] (Future) Run tests
+- [ ] Run formal verification tools
+- [ ] Run tests
   - Deploy on test network (with parameters / interaction from UI)
-- [ ] (Future) Deploy on production network
-- [ ] (Future) Syntax highlighting
-- [ ] (Future) Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
+- [ ] Deploy on production network
+- [ ] Syntax highlighting
+- [ ] Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
 - [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
