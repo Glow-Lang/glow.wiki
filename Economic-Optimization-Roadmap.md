@@ -1,3 +1,7 @@
+- [x] Use user-level merklization instead of system storage to save on gas
+- [ ] Compute merklization vs storage strategy based on expect use cases
+- [ ] Generate EVM code that shortcuts the Solidity ABIs, instead of using Solidity
+- [ ] Have estimates show that our fees are lower than our savings
 - [ ] Gas cost optimization
 - [ ] Gas price models
 - [ ] Auction strategies
