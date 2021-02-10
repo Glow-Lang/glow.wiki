@@ -7,11 +7,11 @@ in way that increases in scope and performance, from a low-level model of what a
 - Horizontally into broader features that extend the expressiveness of the language and the kind of problems it can solve, from simple interactions between two participants using one token, to complex multi-asset trades across time within an unlimited pool of participants.
 
 We broke down our roadmap according to many aspects of our development environment:
-- [Language Features Roadmap](Language Features Roadmap)
-- [User Interface Roadmap](User Interface Roadmap)
-- [Wallet Roadmap](Wallet Roadmap)
-- [Runtime Roadmap](Runtime Roadmap)
-- [Backends Roadmap](Backends Roadmap)
-- [Tooling Roadmap](Tooling Roadmap)
-- [Formal Verification Roadmap](Formal Verification Roadmap)
-- [Economic Optimization](Economic Optimization Roadmap)
+- [Language Features](Roadmap%3a Language Features)
+- [User Interface](Roadmap%3a User Interface)
+- [Wallet](Roadmap%3a Wallet)
+- [Runtime](Roadmap%3a Runtime)
+- [Backends](Roadmap%3a Backends)
+- [Tooling](Roadmap%3a Tooling)
+- [Formal Verification Roadmap](Roadmap%3a Formal Verification)
+- [Economic Optimization](Roadmap%3a Economic Optimization)
