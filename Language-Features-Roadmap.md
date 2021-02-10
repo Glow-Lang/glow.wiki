@@ -5,7 +5,8 @@ Richer interactions:
 - [ ] Off-chain communication
 
 Upward Layers of Abstraction:
-- [ ] Generalized State Channels
+- [ ] Generalized State Channels #112
+- [ ] Space Compression 
 - [ ] Interpreting a VM / Compiling to the VM (see Truebit? Fluence?)
 
 Type System:
