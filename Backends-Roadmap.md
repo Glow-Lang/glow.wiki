@@ -8,7 +8,7 @@ Support multiple blockchains:
 
 ### Bitcoin Script
   - [ ] Bitcoin
-  - [ ] Bitcoin Cash
+  - [ ] Bitcoin Cash [A112](https://github.com/AlacrisIO/meta/issues/112)
   - [ ] Liquid Network
   - [ ] Decred
   - ...
@@ -29,4 +29,9 @@ Support multiple blockchains:
 ### Scilla
   - [ ] Zilliqa
 
+### Algorand
+  - [ ] Algorand
+
 ### More?
+  - [ ] Hedera Hashgraph
+
