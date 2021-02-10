@@ -3,6 +3,7 @@
 Pros:
 - It is a richly statically typed functional language developed by IOHK.
 - It can use Haskell as a metalanguage to write applications in which most of the application is run off-chain but some parts are run in a contract.
+- Plutus actually offers many layers: from Plutus Core, the untyped VM, to the Plutus Application Framework, a complete solution to write DApps.
 
 Cons:
 - It only works on Cardano
