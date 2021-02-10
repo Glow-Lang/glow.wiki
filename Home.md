@@ -8,4 +8,4 @@ how a developer might straightforwardly write that contract by hand in Solidity.
 
 We intend to improve our language in many dimensions. See our [Roadmap](Roadmap).
 
-We also want to understand how our language differs from [Competition](~Competition).
+We also want to understand how our language differs from [Competition](%7cCompetition).
