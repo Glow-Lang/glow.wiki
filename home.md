@@ -7,3 +7,5 @@ how a developer might straightforwardly write that contract by hand in Solidity.
 - Our compiler also generates the associated client code that the same developer might write by hand in JavaScript.
 
 We intend to improve our language in many dimensions. See our [Roadmap](Roadmap).
+
+We also want to understand how our language differs from [Competition](~Competition).
