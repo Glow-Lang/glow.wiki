@@ -1,3 +1,7 @@
+(See also the [Wallet Roadmap](Wallet Roadmap).)
+
+
+
 ### Sending tokens from A to B
 
 This is the simplest “DApp”:
@@ -6,10 +10,6 @@ This is the simplest “DApp”:
 - [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
 - [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
 - [ ] In a single verifiable step, send a basket of tokens across multiple networks.
-
-### Managing identities
-
-- [[Wallet Roadmap]]
 
 ### Simple DApps
 
