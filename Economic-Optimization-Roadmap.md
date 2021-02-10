@@ -1,8 +1,14 @@
 - [x] Use user-level merklization instead of system storage to save on gas
-- [ ] Compute merklization vs storage strategy based on expect use cases
-- [ ] Generate EVM code that shortcuts the Solidity ABIs, instead of using Solidity
-- [ ] Have estimates show that our fees are lower than our savings
-- [ ] Gas cost optimization
+- [x] Generate EVM code that shortcuts the Solidity ABIs, instead of using Solidity
+- [ ] Auctions for posting messages despite FOMO3D-style block-buying attacks
 - [ ] Gas price models
 - [ ] Auction strategies
+- [ ] Compute merklization vs storage strategy based on expect use cases
+- [ ] Have estimates for savings we earn our customers, and pick fees a fraction of that.
+- [ ] Gas cost optimization
 - [ ] Liquidity routing
+- [ ] Operator markets to post messages
+- [ ] Operator markets for GAS computation / insurance
+- [ ] Cost-aware multi-datacenter redundancy for robust and secure DApp deployments
+- [ ] Admin console and alerts to monitor operators
+- [ ] Data analytics to measure and optimize operations from an economic point of view
