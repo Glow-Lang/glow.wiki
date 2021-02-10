@@ -7,9 +7,18 @@ Richer interactions:
 - [ ] Off-chain communication
 
 Upward Layers of Abstraction:
+- [x] Direct-style code generation
 - [ ] Generalized State Channels #112
-- [ ] Space Compression 
-- [ ] Interpreting a VM / Compiling to the VM (see Truebit? Fluence?)
+- [ ] Space Compression [A#128](https://github.com/AlacrisIO/meta/issues/128) (November 2019)
+- [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129) (December 2019)
+- [ ] Some VM in Glow [A#59](https://github.com/AlacrisIO/meta/issues/59) [A#60](https://github.com/AlacrisIO/meta/issues/60) [A#131](https://github.com/AlacrisIO/meta/issues/131) (see also Truebit, Fluence)
+- [ ] Logical queries about a monotonic verifiable data structure (based on [CQL](https://conexus.ai/cql)?)
+- [ ] zero-knowledge proofs for verification of arbitrary Alacrity interactions
+- [ ] Sufficient models of existing blockchains for interoperability [A#110](https://github.com/AlacrisIO/meta/issues/110)
+- [ ] Side-chain Markets with MKB [A#54](https://github.com/AlacrisIO/meta/issues/54) ⇐ *Beta network that enables a Token event*
+- [ ] Operator Markets
+- [ ] Plasma Chains
+- [ ] Game-semantic enforcement of contractual obligations as logical predicates
 
 Type System:
 - [ ] User-defined algebraic datatypes.
