@@ -40,3 +40,4 @@ This is the simplest “DApp”:
 - [ ] Syntax highlighting
 - [ ] Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
 - [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
+- [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
