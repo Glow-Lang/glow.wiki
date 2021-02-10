@@ -1,11 +1,35 @@
-### High-level properties original to Glow
+### Automatically Derived High-level Properties Original to Glow
+- [ ] *Balance*: The amount in sub-accounts of an interaction at the end of the interaction is 0.
 - [ ] *Non-negativity*: Amounts of assets in any account or sub-account are always non-negative.
+- [ ] *No Overflow*: Integer operations never overflow on the happy path, and inputs that might cause overflow are trapped rather than left to cause unhappy behavior.
 - [ ] *Linearity*: Assets cannot be created or destroyed or duplicated or divided,
   only added via explicit deposits, removed via explicit deposits or transferred between accounts.
-- [ ] *Balance*: The amount in sub-accounts of an interaction at the end of the interaction is 0.
-- [ ] *Optimality*: Within the participants' respective explicit economic hypotheses, a/the optimal strategy for each participant is to keep executing his program.
-- [ ] *Non-loss*: Within the participant's explicit economic hypotheses, whatever the actions of other participants, each participant's wallet will keep its value, except for the payment of transaction fees, which is bounded in gas.
-- [ ] *Programmer-defined*: The programmer may specify additional application-dependent invariants of his own to the interaction.
+- [ ] *Liveness*: Within the participants' respective explicit economic hypotheses, a/the optimal strategy for each participant is to keep executing his program.
+- [ ] *Safety*: Within each participant's explicit economic hypotheses, whatever the actions of other participants, the participant's wallet will keep its value, except for the payment of transaction fees, which is bounded in gas.
+- [ ] *Termination*: Interactions always reach the end; servers complete all their requests and reach back the request loop.
+- [ ] *Mutual profit, rather than fairness*:
+    Given probabilistic expectations of costs and benefits in each participant's model,
+    even accounting for fixed gas cost and fixed loss of opportunity for the capital,
+    then, if the user's valuation verifies suitable hypotheses (to be made explicit to the user),
+    the user will profit from using the DApp if the other users cooperate,
+    which they are also interested in doing if *their* valuations verify
+    the suitable complementary hypotheses
+    (e.g. seller vs buyer has opposite utility functions for the given quantity of cash vs the item sold)
+- [ ] *Cooperation*: Formally verify the difference between cooperative flows that can use state channels
+      and adversarial flows that must use a censorship-resistant blockchain
+      (or side chain *market*, if a single operator can be adversarial)
+- [ ] We must document what exactly we verify
+
+### Logic Model for User-Defined High-level Properties Original to Glow
+The programmer may specify additional application-dependent invariants of his own to the interaction.
+- [ ] Concurrent Tree Logic
+- [ ] Epistemic Logic
+- [ ] Linear Logic for resources
+- [ ] Game Semantics
+- [ ] Game Theory
+- [ ] Distinct notions for Liveness and Safety assertions: just choice of top-level quantifiers?
+- [ ] Document the precise semantics of our logic
+- [ ] Generate counter-examples as testing scenarios for proofs of no liveness or no safety
 
 ### Low-level properties like competition
 - [ ] No arithmetic overflow / underflow.
