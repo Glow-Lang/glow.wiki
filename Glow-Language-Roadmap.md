@@ -1,4 +1,5 @@
-****Components****
+We are planning to develop Glow in such a way that at every point starting from our launch,
+we will have a useful product creating value for users and generating revenue for us.
 
 - [Language Features Roadmap](Language Features Roadmap)
 - [User Interface Roadmap](User Interface Roadmap)
@@ -8,5 +9,3 @@
 - [Tooling Roadmap](Tooling Roadmap)
 - [Formal Verification Roadmap](Formal Verification Roadmap)
 - [Economic Optimization](Economic Optimization Roadmap)
-
-TODO: import data from previous project, [Alacrity](https://github.com/AlacrisIO/alacrity/blob/master/docs/bootstrap.md).
