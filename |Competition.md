@@ -1,43 +1,43 @@
-- [ABCI](|Competition: ABCI) from Cosmos
-- [Abridged](|Competition: Abridged) from Abridged
-- [AccordProject](|Competition: AccordProject) from HyperLedger
-- [Agoric](|Competition: Agoric) from Agoric
-- [Alacrity](|Competition: Alacrity) from Alacris
-- [Actus](|Competition: Actus) from Actus
-- [Archetype](|Competition: Archetype) from Archetype
-- [AxLang](|Competition: AxLang) from Axoni
-- [cashscript](|Competition: cashscript) from Bitcoin Cash
-- [Chialisp](|Competition: Chialisp) from Chia
-- [Corda](|Competition: Corda) from Corda
-- [Common Accord](|Competition: Common Accord) from Common Accord
-- [CX](|Competition: CX) from CX
-- [DAML](|Competition: DAML) from Digital Asset
-- [DeepSEA/Blockchain](|Competition: DeepSEA/Blockchain) from CertiK
-- [Dovetail](|Competition: Dovetail) from TIBCO
-- [Enigma](|Competition: Enigma) from Enigma
-- [Ink!](|Competition: Ink!) from Parity / PolkaDot
-- [Lexon](|Competition: Lexon) from ?
-- [Liquidity](|Competition: Liquidity) from OCamlPro (on Tezos)
-- [Mainframe OS](|Competition: Mainframe OS) from ?
-- [Marlowe](|Competition: Marlowe) from Cardano
-- [Michelson](|Competition: Michelson) from Tezos
-- [Motoko](|Competition: Motoko) from Dfinity
-- [Pact](|Competition: Pact) from Kadena
-- [Plutus](|Competition: Plutus) from Cardano
-- [radicle](|Competition: radicle) from ?
-- [Reach](|Competition: Reach) from Reach
-- [Rell](|Competition: Rell) from ?
-- [Rholang](|Competition: Rholang) from Rchain
-- [Scilla](|Competition: Scilla) from Zilliqa
-- [Second State](|Competition: Second State) from ?
-- [Simplicity](|Competition: Simplicity) from Blockstream (on Bitcoin Liquid Network)
-- [Snarky](|Competition: Snarky) from O(1)labs
-- [Solidity](|Competition: Solidity) from Ethereum
-- [Statebox](|Competition: Statebox) from Statebox
-- [Taxa](|Competition: Taxa) from Taxa
-- [TEAL](|Competition: TEAL) from Algorand
-- [TVM](|Competition: TVM) from TON (Telegram)
-- [vyper](|Competition: vyper) from Ethereum
+- [ABCI](%7cCompetition: ABCI) from Cosmos
+- [Abridged](%7cCompetition: Abridged) from Abridged
+- [AccordProject](%7cCompetition: AccordProject) from HyperLedger
+- [Agoric](%7cCompetition: Agoric) from Agoric
+- [Alacrity](%7cCompetition: Alacrity) from Alacris
+- [Actus](%7cCompetition: Actus) from Actus
+- [Archetype](%7cCompetition: Archetype) from Archetype
+- [AxLang](%7cCompetition: AxLang) from Axoni
+- [cashscript](%7cCompetition: cashscript) from Bitcoin Cash
+- [Chialisp](%7cCompetition: Chialisp) from Chia
+- [Corda](%7cCompetition: Corda) from Corda
+- [Common Accord](%7cCompetition: Common Accord) from Common Accord
+- [CX](%7cCompetition: CX) from CX
+- [DAML](%7cCompetition: DAML) from Digital Asset
+- [DeepSEA/Blockchain](%7cCompetition: DeepSEA/Blockchain) from CertiK
+- [Dovetail](%7cCompetition: Dovetail) from TIBCO
+- [Enigma](%7cCompetition: Enigma) from Enigma
+- [Ink!](%7cCompetition: Ink!) from Parity / PolkaDot
+- [Lexon](%7cCompetition: Lexon) from ?
+- [Liquidity](%7cCompetition: Liquidity) from OCamlPro (on Tezos)
+- [Mainframe OS](%7cCompetition: Mainframe OS) from ?
+- [Marlowe](%7cCompetition: Marlowe) from Cardano
+- [Michelson](%7cCompetition: Michelson) from Tezos
+- [Motoko](%7cCompetition: Motoko) from Dfinity
+- [Pact](%7cCompetition: Pact) from Kadena
+- [Plutus](%7cCompetition: Plutus) from Cardano
+- [radicle](%7cCompetition: radicle) from ?
+- [Reach](%7cCompetition: Reach) from Reach
+- [Rell](%7cCompetition: Rell) from ?
+- [Rholang](%7cCompetition: Rholang) from Rchain
+- [Scilla](%7cCompetition: Scilla) from Zilliqa
+- [Second State](%7cCompetition: Second State) from ?
+- [Simplicity](%7cCompetition: Simplicity) from Blockstream (on Bitcoin Liquid Network)
+- [Snarky](%7cCompetition: Snarky) from O(1)labs
+- [Solidity](%7cCompetition: Solidity) from Ethereum
+- [Statebox](%7cCompetition: Statebox) from Statebox
+- [Taxa](%7cCompetition: Taxa) from Taxa
+- [TEAL](%7cCompetition: TEAL) from Algorand
+- [TVM](%7cCompetition: TVM) from TON (Telegram)
+- [vyper](%7cCompetition: vyper) from Ethereum
 
 ### Other resources
 * [Smart Contracts History](https://infominer.id/bitcoin-history/smart-contracts/#smart-contract-history)
