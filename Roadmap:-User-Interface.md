@@ -1,4 +1,4 @@
-(See also the [Wallet Roadmap](Roadmap: Wallet).)
+(See also the [Wallet Roadmap](Roadmap%3a Wallet).)
 
 
 
