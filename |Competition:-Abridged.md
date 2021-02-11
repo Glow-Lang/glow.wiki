@@ -1,0 +1,1 @@
+[Abridged](https://abridged.github.io/splash/)
