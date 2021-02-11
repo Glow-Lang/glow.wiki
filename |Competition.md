@@ -1,8 +1,8 @@
 We are taking notes as to where our competition is and how we differ from them. Our notes may be out-of-date, and we are not specialists in their products, so take these notes with a grain of salt, and please help us improve them with your feedback.
 
+TODO: Turn that into a table with some quick capabilities/scores, and/or some monospace prefix descriptor?
 
 ### Smart Contract Languages
-TODO: Turn that into a table with some quick capabilities/scores?
 
 - [ABCI](%7cCompetition%3a ABCI) from Cosmos
 - [Abridged](%7cCompetition%3a Abridged) from Abridged
@@ -47,17 +47,3 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [TEAL](%7cCompetition%3a TEAL) from Algorand
 - [TVM](%7cCompetition%3a TVM) from TON (Telegram)
 - [vyper](%7cCompetition%3a vyper) from Ethereum
-
-### Other resources
-* [Smart Contracts History](https://infominer.id/bitcoin-history/smart-contracts/#smart-contract-history)
-  is a resource with lots of information about the design of languages to specify "smart contracts",
-  not all of them backed by a blockchain (indeed, going back to the 1960s).
-* Works by [Fritz Henglein](http://hjemmesider.diku.dk/~henglein/).
-
-Quick dump:
-* ??? Is there anything useful in this article? [Impossibility of the Obama-Trump contract](https://eprint.iacr.org/2018/252.pdf) - looks like they assume a successful 51% attack, which makes the entire article moot.
-* https://www.cs.tau.ac.il/~odedp/modularity-for-decidability.pdf
-* https://www.csail.mit.edu/event/type-system-resource-bounds-type-preserving-compilation-and-its-application-ethereum-smart
-* https://arxiv.org/pdf/1812.08829.pdf
-* https://eprint.iacr.org/2018/416.pdf
-* https://www.theblockcrypto.com/post/52004/look-there-where-emerging-use-cases-for-zkps-in-2019
