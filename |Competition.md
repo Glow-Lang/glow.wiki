@@ -15,6 +15,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Aztec](%7cCompetition%3a Aztec) from Aztec
 - [cashscript](%7cCompetition%3a cashscript) from Bitcoin Cash
 - [Chialisp](%7cCompetition%3a Chialisp) from Chia
+- [Clarity](%7cCompetition%3a Clarity) from BlockStack
 - [Corda](%7cCompetition%3a Corda) from Corda
 - [Common Accord](%7cCompetition%3a Common Accord) from Common Accord
 - [CX](%7cCompetition%3a CX) from Skycoin
@@ -22,6 +23,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [DeepSEA/Blockchain](%7cCompetition%3a DeepSEA/Blockchain) from CertiK
 - [Dovetail](%7cCompetition%3a Dovetail) from TIBCO
 - [Enigma](%7cCompetition%3a Enigma) from Enigma
+- [Fluence](%7cCompetition%3a Fluence) from Fluence
 - [Ink!](%7cCompetition%3a Ink!) from Parity / PolkaDot
 - [Lexon](%7cCompetition%3a Lexon) from ?
 - [Liquidity](%7cCompetition%3a Liquidity) from OCamlPro (on Tezos)
@@ -31,7 +33,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Motoko](%7cCompetition%3a Motoko) from Dfinity
 - [Pact](%7cCompetition%3a Pact) from Kadena
 - [Plutus](%7cCompetition%3a Plutus) from Cardano
-- [radicle](%7cCompetition%3a radicle) from ?
+- [radicle](%7cCompetition%3a radicle) from Radicle
 - [Reach](%7cCompetition%3a Reach) from Reach
 - [Rell](%7cCompetition%3a Rell) from Chromia
 - [Rholang](%7cCompetition%3a Rholang) from Rchain
@@ -53,7 +55,6 @@ TODO: Turn that into a table with some quick capabilities/scores?
 * Works by [Fritz Henglein](http://hjemmesider.diku.dk/~henglein/).
 
 Quick dump:
-* blockstack
 * ??? Is there anything useful in this article? [Impossibility of the Obama-Trump contract](https://eprint.iacr.org/2018/252.pdf) - looks like they assume a successful 51% attack, which makes the entire article moot.
 * https://www.cs.tau.ac.il/~odedp/modularity-for-decidability.pdf
 * https://www.csail.mit.edu/event/type-system-resource-bounds-type-preserving-compilation-and-its-application-ethereum-smart
