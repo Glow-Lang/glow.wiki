@@ -1,0 +1,1 @@
+[Taxa](https://taxa.network/) looks very similar to Enigma: they also use a TEE (Trusted Execution Environment) to execute transactions. It is unclear how they do better than Enigma, or how either applies to the majority of DApps.
