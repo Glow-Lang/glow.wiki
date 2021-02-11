@@ -27,7 +27,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Ink!](%7cCompetition%3a Ink!) from Parity / PolkaDot
 - [Lexon](%7cCompetition%3a Lexon) from ?
 - [Liquidity](%7cCompetition%3a Liquidity) from OCamlPro (on Tezos)
-- [Mainframe OS](%7cCompetition%3a Mainframe OS) from ?
+- [Mainframe OS](%7cCompetition%3a Mainframe OS) from Mainframe OS
 - [Marlowe](%7cCompetition%3a Marlowe) from Cardano
 - [Michelson](%7cCompetition%3a Michelson) from Tezos
 - [Motoko](%7cCompetition%3a Motoko) from Dfinity
@@ -38,7 +38,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Rell](%7cCompetition%3a Rell) from Chromia
 - [Rholang](%7cCompetition%3a Rholang) from Rchain
 - [Scilla](%7cCompetition%3a Scilla) from Zilliqa
-- [Second State](%7cCompetition%3a Second State) from ?
+- [Second State](%7cCompetition%3a Second State) from Second State
 - [Simplicity](%7cCompetition%3a Simplicity) from Blockstream (on Bitcoin Liquid Network)
 - [Snarky](%7cCompetition%3a Snarky) from O(1)labs
 - [Solidity](%7cCompetition%3a Solidity) from Ethereum
