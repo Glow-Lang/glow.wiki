@@ -25,7 +25,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Enigma](%7cCompetition%3a Enigma) from Enigma
 - [Fluence](%7cCompetition%3a Fluence) from Fluence
 - [Ink!](%7cCompetition%3a Ink!) from Parity / PolkaDot
-- [Lexon](%7cCompetition%3a Lexon) from ?
+- [Lexon](%7cCompetition%3a Lexon) from Lexon
 - [Liquidity](%7cCompetition%3a Liquidity) from OCamlPro (on Tezos)
 - [Mainframe OS](%7cCompetition%3a Mainframe OS) from Mainframe OS
 - [Marlowe](%7cCompetition%3a Marlowe) from Cardano
