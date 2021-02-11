@@ -4,6 +4,6 @@ Pros:
 - Lisp-like?
 
 Cons:
-- The Lisp is embedded in Python, and not super Lispy.
+- The Lisp is not super Lispy and metaprogrammed from Python as strings; this is backward.
 - Still rather low-level.
-- Nothing about adversariality.
+- Nothing specific to support adversarial DApps, except for basic cryptographic primitives.
