@@ -33,7 +33,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Plutus](%7cCompetition%3a Plutus) from Cardano
 - [radicle](%7cCompetition%3a radicle) from ?
 - [Reach](%7cCompetition%3a Reach) from Reach
-- [Rell](%7cCompetition%3a Rell) from ?
+- [Rell](%7cCompetition%3a Rell) from Chromia
 - [Rholang](%7cCompetition%3a Rholang) from Rchain
 - [Scilla](%7cCompetition%3a Scilla) from Zilliqa
 - [Second State](%7cCompetition%3a Second State) from ?
