@@ -1,0 +1,1 @@
+[Motoko](https://sdk.dfinity.org/language-guide/index.html) is the smart contract language from Dfinity.
