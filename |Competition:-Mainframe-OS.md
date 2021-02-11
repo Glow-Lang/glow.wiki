@@ -1,1 +1,1 @@
-[Mainframe OS](https://docs.mainframeos.com/docs/faq)
+[Mainframe OS](https://docs.mainframeos.com/docs/faq) is yet another platform for distributed applications that claims to be decentralized, but doesn't seem to actually address any of the hard problems.
