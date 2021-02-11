@@ -17,7 +17,7 @@ TODO: Turn that into a table with some quick capabilities/scores?
 - [Chialisp](%7cCompetition%3a Chialisp) from Chia
 - [Corda](%7cCompetition%3a Corda) from Corda
 - [Common Accord](%7cCompetition%3a Common Accord) from Common Accord
-- [CX](%7cCompetition%3a CX) from CX
+- [CX](%7cCompetition%3a CX) from Skycoin
 - [DAML](%7cCompetition%3a DAML) from Digital Asset
 - [DeepSEA/Blockchain](%7cCompetition%3a DeepSEA/Blockchain) from CertiK
 - [Dovetail](%7cCompetition%3a Dovetail) from TIBCO
