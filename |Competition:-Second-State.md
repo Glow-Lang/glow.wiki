@@ -1,0 +1,1 @@
+[Second State](https://docs.secondstate.io/) claims to be a decentralized computing platform, but they don't seem to understand the adversarial world of blockchain DApps.
