@@ -1,7 +1,7 @@
 [Scilla](https://scilla-lang.org/) is the smart contract language from Zilliqa.
 
 Pros:
-- They have a good IDE for developers, [savant](https://savant-ide.zilliqa.com/).
+- They have a good IDE for developers, [savant](https://ide.zilliqa.com/).
 - It is an "intermediate level language", higher-level than the usual VMs and low-level smart contract languages, but still way short of the level of abstraction of Glow.
 
 Par:
