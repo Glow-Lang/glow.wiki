@@ -1,0 +1,1 @@
+[vyper](https://github.com/ethereum/vyper) is supposed to be a "better" alternative to Solidity, but is it? It has a different syntax, more Python-like, but ultimately, it seems to be essentially the same language as Solidity, with a different syntax and a few minor changes.
