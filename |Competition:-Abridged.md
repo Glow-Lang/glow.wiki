@@ -1,1 +1,1 @@
-[Abridged](https://abridged.github.io/splash/)
+[Abridged](https://abridged.github.io/) claims they allow smart contracts without coding, but there isn't much to see on their website yet, except a bunch a javascript boilerplate.
