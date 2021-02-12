@@ -1,5 +1,6 @@
 ### Building
 - [x] Build deterministically via Nix
+- [ ] Use Nix flakes
 - [ ] Fix gxpkg for interactive manual build [G#590](https://github.com/vyzo/gerbil/issues/590)
 
 ### Testing
@@ -15,6 +16,7 @@ Can we validate our code and identify relevant issues before we hit production?
 ### Observability
 Can users and operators see the current state of their DApps?
 - [ ] Launch DApp from IDE.
+- [ ] Generate trace log that can be observed at source-level.
 - [ ] Observe current state of any individual DApp from IDE.
 - [ ] Real-time monitoring for all assets at rest or in flight across all DApps.
 
