@@ -39,6 +39,7 @@ Type System:
 
 Flow control:
 - [x] One party *must* act, i.e. chooses whether to act or timeout.
+- [x] Small functions with no reentrancy allowed.
 - [ ] Small recursive functions, with user-specified loop invariants(?)
 - [ ] "Big" functions.
 - [ ] Multiple-worlds at the same time.
