@@ -1,4 +1,6 @@
 Richer interactions:
+- [x] Support for native asset in interaction
+- [x] Interactions with two participants
 - [ ] Multiple asset classes in the same interaction.
 - [ ] Private interaction parameters
 - [ ] Static number of participants greater than two in an interaction.
@@ -9,6 +11,7 @@ Richer interactions:
 
 Upward Layers of Abstraction:
 - [x] Direct-style code generation
+- [ ] Automatic collateral insertion
 - [ ] Generalized State Channels #112
 - [ ] Space Compression [A#128](https://github.com/AlacrisIO/meta/issues/128) (November 2019)
 - [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129) (December 2019)
@@ -22,6 +25,7 @@ Upward Layers of Abstraction:
 - [ ] Game-semantic enforcement of contractual obligations as logical predicates
 
 Type System:
+- [x] Typechecker based on MLsub
 - [ ] User-defined algebraic datatypes.
 - [ ] Recursive datatypes
 - [ ] A variety of integer types. Refinement typing of Nat with Z3 ?
