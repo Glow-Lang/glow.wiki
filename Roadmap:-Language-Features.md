@@ -44,3 +44,7 @@ Interoperability:
 - [ ] FFI to call Solidity
 - [ ] FFI to be called from Solidity
 - [ ] Support for DApp combining code on multiple blockchains
+
+Optimizations:
+- [ ] Select when to merklize data structures or not.
+- [ ] Better code generator that has a model of the structure of the Ethereum stack.
