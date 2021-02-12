@@ -7,7 +7,7 @@ Richer interactions:
 - [ ] Dynamic set of participants in an interaction
 - [ ] An open set of participants in each of many roles in a DApp
 - [ ] "Choice" points / explicit timeouts / points where more than one participant may act.
-- [ ] Off-chain communication
+- [ ] Off-chain communication as part of the language
 
 Upward Layers of Abstraction:
 - [x] Direct-style code generation
@@ -39,8 +39,8 @@ Type System:
 
 Flow control:
 - [x] One party *must* act, i.e. chooses whether to act or timeout.
-- [x] Small functions with no reentrancy allowed.
-- [ ] Small recursive functions, with user-specified loop invariants(?)
+- [x] "Small" functions (terminate within the transaction) with no reentrancy allowed.
+- [ ] Small functions, recursive, with user-specified loop invariants(?)
 - [ ] "Big" functions.
 - [ ] Multiple-worlds at the same time.
 - [ ] Race condition between multiple participants, typically in a contract where who wins the race ultimately doesn't matter: side-chain operators post independent transactions; higher bidders override lower bidders; a CRDT merges the results; etc.
