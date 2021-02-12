@@ -1,5 +1,6 @@
 Richer interactions:
 - [ ] Multiple asset classes in the same interaction.
+- [ ] Private interaction parameters
 - [ ] Static number of participants greater than two in an interaction.
 - [ ] Dynamic set of participants in an interaction
 - [ ] An open set of participants in each of many roles in a DApp
