@@ -16,6 +16,7 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 ### Accounting
 - [ ] Keep a journal of all transactions
 - [ ] Always log the exchange rate of all assets into the user's unit(s) of accounting
+- [ ] Get exchange rate either from outside oracles or from transaction context itself
 - [ ] Be able to export the transaction journal to CSV
 - [ ] Be able to search or select parts of the transaction journal
 
