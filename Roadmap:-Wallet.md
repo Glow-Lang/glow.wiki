@@ -13,8 +13,13 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [ ] (2021-03) All changes logged in a local monotonic journal. [3d]
   - Use an append-only journal to record all user-level changes and where they originate from.
 
-### Storage
+### Accounting
+- [ ] Keep a journal of all transactions
+- [ ] Always log the exchange rate of all assets into the user's unit(s) of accounting
+- [ ] Be able to export the transaction journal to CSV
+- [ ] Be able to search or select parts of the transaction journal
 
+### Storage
 - [ ] Fully encrypt the private key file (see section below for decrypting)
 - [ ] Encrypt individual entries, not just the whole key file?
 - [ ] Once we have a good story to encrypt the private key file, also encrypt the "public" database (the one with *less* sensitive data).
@@ -22,7 +27,6 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [ ] Make the change journal into a queryable database.
 
 ### Interoperate with existing wallets
-
 - [ ] Prompt user for password at start of interactions
 - [ ] Integrate with gpg-agent and/or ssh-agent
 - [ ] Support whatever linux desktop standards there are for wallets
@@ -36,7 +40,6 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [ ] Write more apps for smaller hardware wallets
 
 ### Addressbook
-
 - [ ] Support sub-identity generation using Hierarchical Deterministic wallets:
   - [BIP32](https://en.bitcoin.it/wiki/BIP_0032) / [BIP39](https://en.bitcoin.it/wiki/BIP_0039) / [BIP43](https://en.bitcoin.it/wiki/BIP_0043) / [BIP44](https://en.bitcoin.it/wiki/BIP_0044) HD wallet
   - [HD wallet in Ethereum](https://wolovim.medium.com/ethereum-201-hd-wallets-11d0c93c87f7)
@@ -65,7 +68,6 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [ ] Managing multi-signature contracts in terms of the identities that partake.
 
 ### Security domains
-
 - [ ] UI for managing tagged context
   - [ ] Every identity has tags, that determine in what contexts to use them.
   - [ ] Contexts are a list of tags or tag filters
