@@ -8,6 +8,7 @@ Richer interactions:
 - [ ] An open set of participants in each of many roles in a DApp
 - [ ] "Choice" points / explicit timeouts / points where more than one participant may act.
 - [ ] Off-chain communication as part of the language
+- [ ] `input` function taking reflective context parameter, integrated with UI
 
 Upward Layers of Abstraction:
 - [x] Direct-style code generation
