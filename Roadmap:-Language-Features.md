@@ -1,4 +1,4 @@
-Richer interactions:
+### Richer interactions
 - [x] Support for native asset in interaction
 - [x] Interactions with two participants
 - [ ] Multiple asset classes in the same interaction.
@@ -10,7 +10,7 @@ Richer interactions:
 - [ ] Off-chain communication as part of the language
 - [ ] `input` function taking reflective context parameter, integrated with UI
 
-Upward Layers of Abstraction:
+### Upward Layers of Abstraction
 - [x] Direct-style code generation
 - [ ] Automatic collateral insertion
 - [ ] Generalized State Channels #112
@@ -25,7 +25,7 @@ Upward Layers of Abstraction:
 - [ ] Plasma Chains
 - [ ] Game-semantic enforcement of contractual obligations as logical predicates
 
-Type System:
+### Type System
 - [x] Typechecker based on MLsub
 - [ ] User-defined algebraic datatypes.
 - [ ] Recursive datatypes
@@ -38,7 +38,7 @@ Type System:
 - [ ] Be able to type our Scheme runtime
 - [ ] Be able to type our Scheme compile-time
 
-Flow control:
+### Flow control
 - [x] One party *must* act, i.e. chooses whether to act or timeout.
 - [x] "Small" functions (terminate within the transaction) with no reentrancy allowed.
 - [ ] Small functions, recursive, with user-specified loop invariants(?)
@@ -47,11 +47,11 @@ Flow control:
 - [ ] Race condition between multiple participants, typically in a contract where who wins the race ultimately doesn't matter: side-chain operators post independent transactions; higher bidders override lower bidders; a CRDT merges the results; etc.
 - [ ] Verification that these choices span all possibilities; drop checks that are not necessary considering the interest of the actor, e.g. if an actor may pick an amount for what they receive, it's their fault if they pick less than the maximum allowed, so the amount needs not be explicitly tested.
 
-Interoperability:
+### Interoperability
 - [ ] FFI to call Solidity
 - [ ] FFI to be called from Solidity
 - [ ] Support for DApp combining code on multiple blockchains
 
-Optimizations:
+### Optimizations
 - [ ] Select when to merklize data structures or not.
 - [ ] Better code generator that has a model of the structure of the Ethereum stack.
