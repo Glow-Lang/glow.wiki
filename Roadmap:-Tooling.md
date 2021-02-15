@@ -5,6 +5,7 @@
 
 ### Compiler Passes
 - [ ] Complete the parser so all tests can work from Glow source
+  + [ ] Pattern Matching, more complex patterns
 
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
