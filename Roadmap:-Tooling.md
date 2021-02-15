@@ -3,6 +3,9 @@
 - [ ] Use Nix flakes
 - [ ] Fix gxpkg for interactive manual build [G#590](https://github.com/vyzo/gerbil/issues/590)
 
+### Compiler Passes
+- [ ] Complete the parser so all tests can work from Glow source
+
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
 - [x] Continuous testing and delivery.
