@@ -29,6 +29,7 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 
 ### Interoperate with existing wallets
 - [ ] Prompt user for password at start of interactions
+- [ ] Use [walletconnect](https://walletconnect.org) protocols
 - [ ] Integrate with gpg-agent and/or ssh-agent
 - [ ] Support whatever linux desktop standards there are for wallets
 - [ ] Support whatever macos desktop standards there are for wallets
