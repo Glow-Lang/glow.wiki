@@ -69,6 +69,12 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
   - etc.?
 - [ ] Managing multi-signature contracts in terms of the identities that partake.
 
+### Reserving assets for a DApp
+- [ ] Have an interface to pre-authorize an application to sign transactions, as long as it only manipulates a given pool of assets.
+  - [ ] Purely virtual client-side accounting
+  - [ ] (If on-chain fees are cheap) actually moving those assets so a sub-address in an HD wallet where the application may know that sub-address's private key.
+  - [ ] Negotiating one of the above with some outside wallet's API?
+
 ### Security domains
 - [ ] UI for managing tagged context
   - [ ] Every identity has tags, that determine in what contexts to use them.
