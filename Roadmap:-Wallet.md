@@ -70,10 +70,14 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [ ] Managing multi-signature contracts in terms of the identities that partake.
 
 ### Reserving assets for a DApp
+We want DApps to be able to complete interactions without users having to nurse every intermediate transaction to health. Indeed, in low-volume DApps, it is appropriate to request confirmation by the user at every step. But if there is a high volume of small interactions, asking for human confirmation at every step actually makes security worse by developing a habit in the operator to rubber stamp everything offered, thus defeating the purpose and opening the operator to attacks that hide a bad transaction in a sea of indistinguishable boring ones. Solution:
 - [ ] Have an interface to pre-authorize an application to sign transactions, as long as it only manipulates a given pool of assets.
-  - [ ] Purely virtual client-side accounting
-  - [ ] (If on-chain fees are cheap) actually moving those assets so a sub-address in an HD wallet where the application may know that sub-address's private key.
-  - [ ] Negotiating one of the above with some outside wallet's API?
+- [ ] "Virtual" solution whereby the authorization consists in handing the keys to the application, or to a somewhat more secure "wallet proxy" for it that enforces some accounting constraints, faithful tx UI, and dropping the key at the end.
+- [ ] (If on-chain fees are cheap) actually moving those assets so a sub-address in an HD wallet where the application may know that sub-address's private key.
+- [ ] Negotiating one of the above with some external wallet's API?
+  - [ ] The wallet may either trust the client with a temporary key (root-key or sub-key depending on fee level), or
+  - [ ] The wallet may give the DApp a token authorizing the DApp to have the wallet do the signing within those limits.
+- [ ] Internally, our own "wallet proxys" may implement the virtual safety approach handing out the UI a token approach, on top of a more barebones wallet API provided by the physical wallet.
 
 ### Security domains
 - [ ] UI for managing tagged context
