@@ -2,6 +2,9 @@ Support multiple blockchains:
 
 ### EVM
   - [x] (2020) Ethereum, Ethereum Classic, Cardano EVM side-chain, etc.
+     - [x] Test on Ethereum
+     - [x] Test on Cardano EVM Devnet
+     - [ ] Test on [Ethereum Classic](https://etclabs.org/), [Binance Smart Chain](https://bnbsmartchain.com/), [SKALE](https://skale.network/), [Celo](https://celo.org), [Quorum](https://www.goquorum.com/developers), [TRON](https://tron.network/), [Klaytn](https://www.klaytn.com/)
   - [ ] (2021Q1) Test on many networks
   - [ ] Dynamic network switching
 
@@ -37,5 +40,6 @@ Support multiple blockchains:
   - [ ] Algorand
 
 ### More?
-  - [ ] [Hedera Hashgraph](https://hedera.com/services)? EVM?
+  - [ ] Use some proven-correct compiler infrastructure such as [DeepSEA/Blockchain](https://certik.org/deepsea_blockchain.html) or [CakeML](https://github.com/CakeML/cakeml) as backend?
+  - [ ] [Hedera Hashgraph](https://hedera.com/services) through its EVM?
   - [ ] EOS
