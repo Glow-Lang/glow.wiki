@@ -41,5 +41,5 @@ Support multiple blockchains:
 
 ### More?
   - [ ] Use some proven-correct compiler infrastructure such as [DeepSEA/Blockchain](https://certik.org/deepsea_blockchain.html) or [CakeML](https://github.com/CakeML/cakeml) as backend?
-  - [ ] [Hedera Hashgraph](https://hedera.com/services) through its EVM?
+  - [ ] [Hedera Hashgraph](https://hedera.com/services)? Through its EVM subchains?
   - [ ] EOS
