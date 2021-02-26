@@ -18,7 +18,7 @@
 - [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129) (December 2019)
 - [ ] Some VM in Glow [A#59](https://github.com/AlacrisIO/meta/issues/59) [A#60](https://github.com/AlacrisIO/meta/issues/60) [A#131](https://github.com/AlacrisIO/meta/issues/131) (see also Truebit, Fluence)
 - [ ] Logical queries about a monotonic verifiable data structure (based on [CQL](https://conexus.ai/cql)?)
-- [ ] zero-knowledge proofs for verification of arbitrary Alacrity interactions
+- [ ] zero-knowledge proofs for verification of arbitrary Glow interactions
 - [ ] Sufficient models of existing blockchains for interoperability [A#110](https://github.com/AlacrisIO/meta/issues/110)
 - [ ] Side-chain Markets with MKB [A#54](https://github.com/AlacrisIO/meta/issues/54) ⇐ *Beta network that enables a Token event*
 - [ ] Operator Markets
