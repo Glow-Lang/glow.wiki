@@ -1,4 +1,6 @@
-Support multiple blockchains:
+Support multiple blockchains.
+
+See costs at the end.
 
 ### EVM
   - [x] (2020) Ethereum, Ethereum Classic, Cardano EVM side-chain, etc.
@@ -47,3 +49,14 @@ Each Bitcoin fork has its own variant of Bitcoin Script, and while none of them 
   - [ ] Use some proven-correct compiler infrastructure such as [DeepSEA/Blockchain](https://certik.org/deepsea_blockchain.html) or [CakeML](https://github.com/CakeML/cakeml) as backend?
   - [ ] [Hedera Hashgraph](https://hedera.com/services)? Through its EVM subchains?
   - [ ] EOS
+
+### Costs
+
+How difficult is it to support another blockchain? It depends.
+
+- A generic EVM blockchain? For $25K/year, MuKn will not just add a few lines in a config file, but add a test job on our CI toolchain, and making sure the network keeps working. You also pay for the marketing presence.
+- Same as above plus but with additional modifications to the EVM? Depending on the modifications, probably one month of work and $25K to $50K to initially support the chain, plus between $30K and $100K a year to make sure things keep working as your and our code evolve.
+- A non-EVM blockchain designed for Smart Contracts, such as EOS, Tezos, Nervos, Algorand, etc.? Two months and $50K for an initial prototype, then depending on issues found or not, $0 to $300K to make it an actual product. Then $150K to $300K a year to keep it running as your and our code evolve.
+- A Bitcoin clone or fork? Assuming it has the opcodes missing in BTC, that allow to write a smart contract (like BCH's OP_CHECKDATASIG or blockstream's OP_CHECKSIGFROMSTACK, or Bitcoin Unlimited's OP_DATASIGVERIFY, maybe OP_CHECKTEMPLATEVERIFY), then it's 6 months and $300K to work around all the quirks and limitations of the script, and then $300 to $1M a year to maintain the code and keep making the performance improvements.
+- Current BTC network without the required opcode updates? It's actually still possible, but will cost $1M over a year just for the initial development, to use the advanced tricks required to make it work at all, at which point fees in the general case may be 10x-50x higher than the already high fees above. Then $500K to $3M per year to keep it running.
+
