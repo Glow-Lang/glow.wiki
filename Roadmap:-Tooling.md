@@ -1,5 +1,6 @@
 ### Documentation
 - [ ] Search engine on the website
+- [ ] Divide website in 4 quadrants: (goal-oriented vs exploratory) vs (concrete vs abstract)
 
 ### Building
 - [x] Build deterministically via Nix
