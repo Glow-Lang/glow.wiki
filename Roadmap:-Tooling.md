@@ -1,3 +1,6 @@
+### Documentation
+- [ ] Search engine on the website
+
 ### Building
 - [x] Build deterministically via Nix
 - [ ] Use Nix flakes
