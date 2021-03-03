@@ -13,7 +13,7 @@
 ## Implement critical language features
 - support custom datatypes
 - make functions re-entrant
-- do TODOs in setup-tail-call
+- do TODOs in `setup-tail-call`
 
 ## Prepare for additional backends
 - abstract participant runtime and on-chain code generator
