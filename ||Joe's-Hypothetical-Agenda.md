@@ -1,9 +1,9 @@
 ## Pay technical debt
-- replace classes with prototypes
-- find a better home for various utility functions
+- replace classes with prototypes in runtime
 - enable trace logging in runtime and code generator
-- implement mobile version of DApps page on glow-lang.org
 - minimize boilerplate for builtin functions
+- find a better home for various utility functions
+- implement mobile version of DApps page on glow-lang.org
 
 ## Improve CLI
 - enable interactions with no inputs to be run entirely with a single command (buy_sig + coin_flip)
