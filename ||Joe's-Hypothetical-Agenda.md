@@ -1,6 +1,6 @@
 ## Pay technical debt
-- replace classes with prototypes in runtime
-- enable trace logging in runtime and code generator
+- replace all classes with prototypes in `runtime/*`
+- enable trace logging in participant runtime and EVM code generator
 - minimize boilerplate for builtin functions
 - find a better home for various utility functions
 - implement mobile version of DApps page on glow-lang.org
