@@ -6,7 +6,7 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
 - [x] (2021-02) Design private vs public key rings schemas
 - [x] (2021-02) Add CLI to add/remove/edit/tag public key information(?)
 - [x] (2021-02) Add CLI to add/remove/generate/list/edit private keys (stored as secret data, identified by public address and/or public key identifier). Use `clobber-file salt: #t` to update the JSON file.
-- [ ] (2021-03) Identities as first-class UI-manipulatable objects. [5d]
+- [ ] (2021-03) Identities as first-class UI-manipulatable objects. See [#149](https://gitlab.com/mukn/glow/-/issues/149)[5d]
   - There is a Rolodex, “contact set” of known identities.
   - Some identities we control: we have known private keys (or we trust some other device we control to have access to them).
   - Identities have hierarchical subidentities.
