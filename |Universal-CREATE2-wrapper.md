@@ -10,11 +10,13 @@ had it pre-sign transactions to create a trivial CREATE2-wrapper contract with n
 
 Then, I deleted that address.
 
-You don't have to trust me on it: you can and must verify that the contract either exists with the correct content, or that creator address was never used on your blockchain. If those conditions aren't satisfied, then either:
+You don't have to trust me on it: you can and must verify that the contract either exists with the correct content, or that the creator address was never used on your blockchain yet. If those conditions aren't satisfied, then either:
 (1) the blockchain has a starting nonce other than 0,
 (2) someone broke the encryption (then all blockchains are broken), or
 (3) I lied to you.
-The most I can steal by lying is the gas to create the contract (minus the tx fee), and then again only if I'm sophisticated enough to race your transactions between the one that funds the creator address and the one that creates the contract. That would be a piss poor reward for losing my reputation forever. But, again, please don't take my word: make sure the contract was created correctly on a given blockchain before you rely on it existing.
+As long as you verify as above, the most I can steal by lying is the gas to create the contract (minus the tx fee), once, on a single network, and then again only if I'm sophisticated enough to race your transactions between the one that funds the creator address and the one that creates the contract. That would be a piss poor reward for losing my reputation forever. But, again, please don't take my word: make sure the contract was created correctly on a given blockchain before you rely on it existing.
+
+To create the contract, fund the creator address of the transactions below with enough gas to cover the creation, then post the presigned creating transaction below that corresponds to the suitable level of gas on your blockchain. Or use the corresponding functions in `gerbil-ethereum` to do it for you.
 
 Full source code is in https://github.com/fare/gerbil-ethereum/blob/master/meta-create2.ss
 
