@@ -50,6 +50,9 @@ Each Bitcoin fork has its own variant of Bitcoin Script, and while none of them 
   - [ ] [Hedera Hashgraph](https://hedera.com/services)? Through its EVM subchains?
   - [ ] EOS
 
+### Centralized solutions
+Many digital assets, being centrally issued and backed, may as well be centrally managed for much reduced fees. We shall support direct execution of Glow DApps against such platforms, easy and secure deployment of these platforms for central issuers of digital assets.
+
 ### Costs
 
 How difficult is it to support another blockchain? It depends.
