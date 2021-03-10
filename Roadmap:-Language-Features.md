@@ -1,19 +1,19 @@
 ### Richer interactions
 - [x] Support for native asset in interaction
 - [x] Interactions with two participants
-- [ ] Multiple asset classes in the same interaction.
-- [ ] Private interaction parameters
+- [ ] Multiple asset classes in the same interaction. [#7](https://gitlab.com/mukn/glow/-/issues/7)
+- [ ] Private interaction parameters [#47](https://gitlab.com/mukn/glow/-/issues/47)
 - [ ] Static number of participants greater than two in an interaction.
 - [ ] Dynamic set of participants in an interaction
 - [ ] An open set of participants in each of many roles in a DApp
-- [ ] "Choice" points / explicit timeouts / points where more than one participant may act.
+- [ ] "Choice" points / explicit timeouts / points where more than one participant may act. [#25](https://gitlab.com/mukn/glow/-/issues/25)
 - [ ] Off-chain communication as part of the language
 - [ ] `input` function taking reflective context parameter, integrated with UI
 
 ### Upward Layers of Abstraction
 - [x] Direct-style code generation
-- [ ] Automatic collateral insertion
-- [ ] Generalized State Channels #112
+- [ ] Automatic collateral insertion [#26](https://gitlab.com/mukn/glow/-/issues/26)
+- [ ] Generalized State Channels [#112](https://gitlab.com/mukn/glow/-/issues/112)
 - [ ] Space Compression [A#128](https://github.com/AlacrisIO/meta/issues/128) (November 2019)
 - [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129) (December 2019)
 - [ ] Some VM in Glow [A#59](https://github.com/AlacrisIO/meta/issues/59) [A#60](https://github.com/AlacrisIO/meta/issues/60) [A#131](https://github.com/AlacrisIO/meta/issues/131) (see also Truebit, Fluence)
@@ -27,7 +27,8 @@
 
 ### Type System
 - [x] Typechecker based on MLsub
-- [ ] User-defined algebraic datatypes.
+- [ ] User-defined algebraic datatypes [#68](https://gitlab.com/mukn/glow/-/issues/68)
+- [ ] Recursive functions
 - [ ] Recursive datatypes
 - [ ] A variety of integer types. Refinement typing of Nat with Z3 ?
 - [ ] Bytes type, maybe also string types?
