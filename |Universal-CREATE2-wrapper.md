@@ -20,6 +20,8 @@ To create the contract, fund the creator address of the transactions below with 
 
 Full source code is in https://github.com/fare/gerbil-ethereum/blob/master/meta-create2.ss
 
+Note that to post such transactions on `go-ethereum` 1.10 and later, you may need to start `geth` with the option `--rpc.allow-unprotected-txs=true`.
+
 Here is the list of transactions:
 
 ```
