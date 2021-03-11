@@ -6,7 +6,7 @@ See costs at the end.
   - [x] (2020) Ethereum, Ethereum Classic, Cardano EVM side-chain, etc.
      - [x] Test on Ethereum
      - [x] Test on Cardano EVM Devnet
-     - [ ] Test on [Ethereum Classic](https://etclabs.org/), [Binance Smart Chain](https://bnbsmartchain.com/), [SKALE](https://skale.network/), [Celo](https://celo.org), [Quorum](https://www.goquorum.com/developers), [TRON](https://tron.network/), [Klaytn](https://www.klaytn.com/), [VeChain](https://www.vechain.com), Athereum, TomoChain, GoChain, Harmony One...
+     - [ ] Test on [Ethereum Classic](https://etclabs.org/), [Binance Smart Chain](https://bnbsmartchain.com/), [SKALE](https://skale.network/), [Celo](https://celo.org), [Quorum](https://www.goquorum.com/developers), [TRON](https://tron.network/), [Klaytn](https://www.klaytn.com/), [VeChain](https://www.vechain.com), [Fantom](https://www.fantom.foundation/), Athereum, TomoChain, GoChain, Harmony One...
   - [ ] (2021Q1) Test on many networks
   - [ ] Dynamic network switching
 
