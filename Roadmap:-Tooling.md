@@ -4,7 +4,7 @@
 
 ### Building
 - [x] Build deterministically via Nix
-- [ ] Use Nix flakes
+- [ ] Use Nix flakes? Migrate to GUIX?
 - [ ] Fix gxpkg for interactive manual build [G#590](https://github.com/vyzo/gerbil/issues/590)
 
 ### Compiler Passes
@@ -42,6 +42,7 @@ Can operators fix issues in Production?
 
 ### DApp Upgradability
 Can we smoothly upgrade a DApp to enable new features or security fixes, without losing assets or users in the process?
+- [ ] Remembering by hash old versions of contracts as compiled by previous versions of the compiler (especially after they’ve been deployed in production)
 - [ ] Code upgrade within one contract by participant/operator agreement
 - [ ] Support for centralized upgradable contracts
 - [ ] Asset migration from one contract to the next
