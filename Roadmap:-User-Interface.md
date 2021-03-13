@@ -63,7 +63,11 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
 - [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
 
 ### Interactive Debugging
+Can developers identify and fix issues during development?
+- [ ] Understandable, searchable, actionable error messages
 - [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
+- [ ] Source-level debugging at many language levels
+- [ ] Runtime debugging (SLIME and/or language server)
 - [ ] Running an interaction with debugging enabled from the start
 - [ ] Enabling the debugger in the middle of an interaction
 - [ ] Replaying previous traces
