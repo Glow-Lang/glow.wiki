@@ -9,6 +9,7 @@ in way that increases in scope and performance, from a low-level model of what a
 We broke down our roadmap according to many aspects of our development environment:
 - [Language Features](Roadmap%3a Language Features)
 - [User Interface](Roadmap%3a User Interface)
+- [Developer Interface](Roadmap%3a Developer Interface)
 - [Wallet](Roadmap%3a Wallet)
 - [Runtime](Roadmap%3a Runtime)
 - [Backends](Roadmap%3a Backends)
