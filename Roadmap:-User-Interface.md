@@ -40,6 +40,14 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - Deploy on test network (with parameters / interaction from UI)
 - [ ] Deploy on production network
 - [ ] Syntax highlighting
-- [ ] Debugger to deploy, run, trace, omniscient-debugging, debug, replay an arbitrary interaction, and even—intervene in it.
+- [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
+- [ ] Debugger
+  - [ ] Running an interaction with debugging enabled from the start
+  - [ ] Enabling the debugger in the middle of an interaction
+  - [ ] Replaying previous traces
+  - [ ] Zooming in or out of traces (recompute if needed)
+  - [ ] Omniscient debugging (with proper traces, can be retroactive)
+  - [ ] Evaluating prospective branching futures from any point in a trace
+  - [ ] Intervene in ongoing live interaction.
 - [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
 - [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
