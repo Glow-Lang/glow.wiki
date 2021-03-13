@@ -59,17 +59,18 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
 - [ ] Deploy on production network
 - [ ] Syntax highlighting
   - [ ] Background coloring depending on which role is active & whether the action is private/public
-- [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
-- [ ] Debugger
-  - [ ] Running an interaction with debugging enabled from the start
-  - [ ] Enabling the debugger in the middle of an interaction
-  - [ ] Replaying previous traces
-  - [ ] Zooming in or out of traces (recompute if needed)
-  - [ ] Omniscient debugging (with proper traces, can be retroactive)
-  - [ ] Evaluating prospective branching futures from any point in a trace
-  - [ ] Intervene in ongoing live interaction.
-  - [ ] Debugging is always on, only lens is super-high-level by default just to provide feedback about progress.
-  - [ ] Running on an abstract blockchain with immediate confirmation and/or concurrency control to test race conditions.
-  - [ ] Injecting failures for testing with the same infrastructure as debugging
 - [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
 - [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
+
+### Interactive Debugging
+- [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
+- [ ] Running an interaction with debugging enabled from the start
+- [ ] Enabling the debugger in the middle of an interaction
+- [ ] Replaying previous traces
+- [ ] Zooming in or out of traces (recompute if needed)
+- [ ] Omniscient debugging (with proper traces, can be retroactive)
+- [ ] Evaluating prospective branching futures from any point in a trace
+- [ ] Intervene in ongoing live interaction.
+- [ ] Debugging is always on, only lens is super-high-level by default just to provide feedback about progress.
+- [ ] Running on an abstract blockchain with immediate confirmation and/or concurrency control to test race conditions.
+- [ ] Injecting failures for testing with the same infrastructure as debugging
