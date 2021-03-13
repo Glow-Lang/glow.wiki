@@ -78,3 +78,15 @@ Can developers identify and fix issues during development?
 - [ ] Debugging is always on, only lens is super-high-level by default just to provide feedback about progress.
 - [ ] Running on an abstract blockchain with immediate confirmation and/or concurrency control to test race conditions.
 - [ ] Injecting failures for testing with the same infrastructure as debugging
+
+### Observability
+Can users and operators see the current state of their DApps?
+- [ ] Launch DApp from IDE.
+- [ ] Generate trace log that can be observed at source-level.
+- [ ] Observe current state of any individual DApp from IDE.
+- [ ] Real-time monitoring for all assets at rest or in flight across all DApps.
+
+### Actionability
+Can operators fix issues in Production?
+- [ ] Detect fishy situations, get alerts
+- [ ] Allow operators to temporarily freeze some DApps or manually take over, especially if/when the automated handlers are stuck somehow.
