@@ -1,4 +1,4 @@
-(March 2021. For historical reasons only. To be deleted in 2022? Pending items all copied to the [Roadmap](Roadmap).)
+(March 2021. For historical reasons only. To be deleted in 2022? Pending items all copied to the [Roadmap](Roadmap) already.)
 
 ## Pay technical debt
 - [x] replace all classes with prototypes in `runtime/*` [!117](https://gitlab.com/mukn/glow/-/merge_requests/117)
