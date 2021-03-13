@@ -26,6 +26,11 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
     - [ ] Whom do you trust to see your IP address vs communicate via onion routing / mix network?
   - [ ] Finding other people by p2p identities
   - [ ] Directories to find other people
+
+### DApp Explorer
+- [ ] Easy access to DApp library from the sidebar.
+- [ ] automagically place DApps in a 2d layout like productchart.com
+- [ ] zoom or hover on DApp to see its source
 - [ ] Chat integration
   - [ ] Text chat
   - [ ] Copy/paste
@@ -38,9 +43,4 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - [ ] Video chat at the same time as the above
   - [ ] Locally searchable message database
   - [ ] Email replacement?
-
-### DApp Explorer
-- [ ] Easy access to DApp library from the sidebar.
-- [ ] automagically place DApps in a 2d layout like productchart.com
-- [ ] zoom or hover on DApp to see its source
 - [ ] Market integration
