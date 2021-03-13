@@ -14,6 +14,7 @@
   + [ ] Pattern Matching, more complex patterns
 - [ ] abstract participant runtime and on-chain code generator
 - [ ] code gen as much of gerbil-cardano as possible with TemplateHaskell
+- [ ] do TODOs in `setup-tail-call`
 
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
