@@ -1,4 +1,5 @@
-(See also the [Wallet Roadmap](Roadmap%3a Wallet).)
+(See also the [Wallet Roadmap](Roadmap%3a Wallet), or the [Developer Interface Roadmap](Roadmap%3a Developer Interface))
+
 
 ### Sending tokens from A to B
 
@@ -43,50 +44,3 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
 - [ ] automagically place DApps in a 2d layout like productchart.com
 - [ ] zoom or hover on DApp to see its source
 - [ ] Market integration
-
-### Developer Interface
-
-- [ ] (2021-05) API for writing UIs to Glow DApps [5d]
-  - The network interaction is specified using Glow
-  - The UI is written in Scheme or JS
-- [ ] (2021-05) Gerbil Scheme REPL based on https://gambitscheme.org/try on which to run interactions [5d]
-- [ ] (2021-06) Text Editor plus buttons/forms for actions: [2d]
-  - Save / Load
-  - Compile
-- [ ] Run formal verification tools
-- [ ] Run tests
-  - Deploy on test network (with parameters / interaction from UI)
-- [ ] Deploy on production network
-- [ ] Syntax highlighting
-  - [ ] Background coloring depending on which role is active & whether the action is private/public
-- [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
-- [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
-
-### Interactive Debugging
-Can developers identify and fix issues during development?
-- [ ] Understandable, searchable, actionable error messages
-- [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
-- [ ] Source-level debugging at many language levels
-- [ ] Runtime debugging (SLIME and/or language server)
-- [ ] Running an interaction with debugging enabled from the start
-- [ ] Enabling the debugger in the middle of an interaction
-- [ ] Replaying previous traces
-- [ ] Zooming in or out of traces (recompute if needed)
-- [ ] Omniscient debugging (with proper traces, can be retroactive)
-- [ ] Evaluating prospective branching futures from any point in a trace
-- [ ] Intervene in ongoing live interaction.
-- [ ] Debugging is always on, only lens is super-high-level by default just to provide feedback about progress.
-- [ ] Running on an abstract blockchain with immediate confirmation and/or concurrency control to test race conditions.
-- [ ] Injecting failures for testing with the same infrastructure as debugging
-
-### Observability
-Can users and operators see the current state of their DApps?
-- [ ] Launch DApp from IDE.
-- [ ] Generate trace log that can be observed at source-level.
-- [ ] Observe current state of any individual DApp from IDE.
-- [ ] Real-time monitoring for all assets at rest or in flight across all DApps.
-
-### Actionability
-Can operators fix issues in Production?
-- [ ] Detect fishy situations, get alerts
-- [ ] Allow operators to temporarily freeze some DApps or manually take over, especially if/when the automated handlers are stuck somehow.
