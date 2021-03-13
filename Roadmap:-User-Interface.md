@@ -23,7 +23,12 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - The user is alerted in case funds are insufficient e.g. because the price of gas shot up.
 - [ ] (2021-04) UI for a basket swap contract [2d]
   - I sell you this basket of tokens, you sell me that basket of tokens. Atomic transaction.
+- Contact management
+  - [ ] Maintaining your own contact list
+  - [ ] Finding other people by p2p identities
+  - [ ] Directories to find other people
 - [ ] Chat integration
+  - [ ] Ability to negotiate terms of an interaction in a chat
 - [ ] Market integration
 
 ### Developer Interface
@@ -40,6 +45,7 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - Deploy on test network (with parameters / interaction from UI)
 - [ ] Deploy on production network
 - [ ] Syntax highlighting
+  - [ ] Background coloring depending on which role is active & whether the action is private/public
 - [ ] Traces, at various levels of abstractions, as objects you can manipulate, compare, etc.
 - [ ] Debugger
   - [ ] Running an interaction with debugging enabled from the start
@@ -49,5 +55,8 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - [ ] Omniscient debugging (with proper traces, can be retroactive)
   - [ ] Evaluating prospective branching futures from any point in a trace
   - [ ] Intervene in ongoing live interaction.
+  - [ ] Debugging is always on, only lens is super-high-level by default just to provide feedback about progress.
+  - [ ] Running on an abstract blockchain with immediate confirmation and/or concurrency control to test race conditions.
+  - [ ] Injecting failures for testing with the same infrastructure as debugging
 - [ ] Structured Editing a la Hazel, Darklang, Unison, Lamdu, ProjecturEd, etc.
 - [ ] Graphical programming a la Blockly, Scratch, Snap!, etc.
