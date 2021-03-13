@@ -6,7 +6,7 @@ Welcome to the [Glow language](https://glow-lang.org/) development Wiki. This wi
 how a developer might straightforwardly write that contract by hand in Solidity.
 - Our compiler also generates the associated client code that the same developer might write by hand in JavaScript.
 
-*Glow*'s official website is [Glow-Lang.org](https://glow-lang.org). See also the [Glow Whitepaper](https://j.mp/GlowWhitepaper2020).
+*Glow*'s official website is [Glow-Lang.org](https://glow-lang.org). See the official [Glow documentation](https://glow-lang.org/docs/index.html), or the original [Glow Whitepaper](https://j.mp/GlowWhitepaper2020).
 
 We intend to improve our language along many dimensions. See our [Roadmap](Roadmap).
 
