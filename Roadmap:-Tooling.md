@@ -1,3 +1,5 @@
+See also the [Roadmap: Developer Interface](Roadmap%3a Developer Interface)
+
 ### Documentation
 - [ ] Search engine on the website
 - [ ] Divide website in 4 quadrants: (goal-oriented vs exploratory) vs (concrete vs abstract)
@@ -20,25 +22,6 @@ Can we validate our code and identify relevant issues before we hit production?
 - [ ] Test attack/failure scenarios.
 - [ ] Review real-world attacks/failures and make sure we cover them.
 - [ ] Provide check-lists for auditing apps
-
-### Observability
-Can users and operators see the current state of their DApps?
-- [ ] Launch DApp from IDE.
-- [ ] Generate trace log that can be observed at source-level.
-- [ ] Observe current state of any individual DApp from IDE.
-- [ ] Real-time monitoring for all assets at rest or in flight across all DApps.
-
-### Debuggability
-Can developers identify and fix issues during development?
-- [ ] Syntax highlighting
-- [ ] Understandable, searchable, actionable error messages
-- [ ] Runtime debugging (SLIME and/or language server)
-- [ ] Source-level debugging at many language levels
-
-### Actionability
-Can operators fix issues in Production?
-- [ ] Detect fishy situations, get alerts
-- [ ] Allow operators to temporarily freeze some DApps or manually take over, especially if/when the automated handlers are stuck somehow.
 
 ### DApp Upgradability
 Can we smoothly upgrade a DApp to enable new features or security fixes, without losing assets or users in the process?
