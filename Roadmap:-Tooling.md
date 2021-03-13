@@ -12,6 +12,8 @@
 ### Compiler Passes
 - [ ] Complete the parser so all tests can work from Glow source
   + [ ] Pattern Matching, more complex patterns
+- [ ] abstract participant runtime and on-chain code generator
+- [ ] code gen as much of gerbil-cardano as possible with TemplateHaskell
 
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
