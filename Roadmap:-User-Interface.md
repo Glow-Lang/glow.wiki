@@ -1,7 +1,5 @@
 (See also the [Wallet Roadmap](Roadmap%3a Wallet).)
 
-
-
 ### Sending tokens from A to B
 
 This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124))
@@ -11,7 +9,6 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
 - [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
 - [ ] ***ALWAYS*** also gather, display and record prices in terms of the user's unit of fiscal accounting (e.g. USD, CAD, EUR, JPY, etc. — for test networks, have a tUSD, tCAD, etc.)
 - [ ] In a single verifiable step, send a basket of tokens across multiple networks.
-
 
 ### Simple DApps
 
@@ -25,10 +22,26 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
   - I sell you this basket of tokens, you sell me that basket of tokens. Atomic transaction.
 - Contact management
   - [ ] Maintaining your own contact list
+    - [ ] Whom do you trust to see your IP address vs communicate via onion routing / mix network?
   - [ ] Finding other people by p2p identities
   - [ ] Directories to find other people
 - [ ] Chat integration
+  - [ ] Text chat
+  - [ ] Copy/paste
+    - [ ] With context-dependent restrictions?
+    - [ ] Insert cancellable lazy values while waiting for authorization?
+  - [ ] Drag&drop
+    - [ ] With context-dependent restrictions as for copy/paste
   - [ ] Ability to negotiate terms of an interaction in a chat
+  - [ ] Automated assistance in filtering out unacceptable deals
+  - [ ] Video chat at the same time as the above
+  - [ ] Locally searchable message database
+  - [ ] Email replacement?
+
+### DApp Explorer
+- [ ] Easy access to DApp library from the sidebar.
+- [ ] automagically place DApps in a 2d layout like productchart.com
+- [ ] zoom or hover on DApp to see its source
 - [ ] Market integration
 
 ### Developer Interface
