@@ -1,5 +1,15 @@
 (See also the [Developer Interface Roadmap](Roadmap%3a Developer Interface))
 
+## Pay technical debt
+- [ ] enable trace logging in participant runtime and EVM code generator
+- [ ] minimize boilerplate for builtin functions
+- [ ] find a better home for various utility functions
+- [ ] implement mobile version of DApps page on glow-lang.org
+
+## Improve CLI
+- [ ] enable interactions with no inputs (or known-in-advance inputs) to be run entirely with a single command (buy_sig + coin_flip + rps)
+- [ ] enable interactions with user inputs to be run entirely with a single command (rps_simple)
+
 ### Documentation
 - [ ] Search engine on the website
 - [ ] Divide website in 4 quadrants: (goal-oriented vs exploratory) vs (concrete vs abstract)
@@ -19,6 +29,7 @@
 ### Testing
 Can we validate our code and identify relevant issues before we hit production?
 - [x] Continuous testing and delivery.
+- [ ] have integration tests invoke CLI from separate processes
 - [ ] Unit tests with minimal need for infrastructure.
 - [ ] Integration tests with various supported networks.
 - [ ] Property-based testing.
