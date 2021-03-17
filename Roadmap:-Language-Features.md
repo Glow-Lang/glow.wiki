@@ -15,8 +15,8 @@
 - [x] Direct-style code generation
 - [ ] Automatic collateral insertion [#26](https://gitlab.com/mukn/glow/-/issues/26)
 - [ ] Generalized State Channels [#112](https://gitlab.com/mukn/glow/-/issues/112)
-- [ ] Space Compression [A#128](https://github.com/AlacrisIO/meta/issues/128) (November 2019)
-- [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129) (December 2019)
+- [ ] Space Compression [A#128](https://github.com/AlacrisIO/meta/issues/128)
+- [ ] Time Compression [A#129](https://github.com/AlacrisIO/meta/issues/129)
 - [ ] Some VM in Glow [A#59](https://github.com/AlacrisIO/meta/issues/59) [A#60](https://github.com/AlacrisIO/meta/issues/60) [A#131](https://github.com/AlacrisIO/meta/issues/131) (see also Truebit, Fluence)
 - [ ] Logical queries about a monotonic verifiable data structure (based on [CQL](https://conexus.ai/cql)?)
 - [ ] zero-knowledge proofs for verification of arbitrary Glow interactions, so Glow can compile everything down to zk-SNARK's, and everyone watching the chain can see that some contract was invoked, yet no one can know what the contract was about unless a participant tells them what only they know—all that can be inferred is the number of steps taken.
