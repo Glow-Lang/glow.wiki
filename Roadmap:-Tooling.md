@@ -6,10 +6,6 @@
 - [ ] find a better home for various utility functions
 - [ ] implement mobile version of DApps page on glow-lang.org
 
-## Improve CLI
-- [ ] enable interactions with no inputs (or known-in-advance inputs) to be run entirely with a single command (buy_sig + coin_flip + rps)
-- [ ] enable interactions with user inputs to be run entirely with a single command (rps_simple)
-
 ### Documentation
 - [ ] Search engine on the website
 - [ ] Divide website in 4 quadrants: (goal-oriented vs exploratory) vs (concrete vs abstract)
