@@ -1,7 +1,7 @@
 ### Command-Line Interface
 - [x] Basic CLI
 - [x] CLI discoverability through `help` command
-- [ ] Issue an error when a contact or identity would be overwritten, with actionable advice to retry with additional the `--overwrite` flag to proceed with no error.
+- [ ] Issue an error when a contact or identity would be overwritten, with actionable advice to retry with additional the `--overwrite` flag to proceed with no error. [#155](https://gitlab.com/mukn/glow/-/issues/155)
 - [ ] enable interactions with no inputs (or known-in-advance inputs) to be run entirely with a single command (buy_sig + coin_flip + rps)
 - [ ] enable interactions with user inputs to be run entirely with a single command (rps_simple)
 
