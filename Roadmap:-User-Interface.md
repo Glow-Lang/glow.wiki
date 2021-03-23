@@ -5,7 +5,7 @@
 This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124))
 - [x] (2021-02) Just send tokens from A to B, from a single type, on a single network. [3d]
 - [ ] (2021-02) Send a basket of tokens of many types, in one step per token type. [2d]
-- [ ] (2021-02) Send a basket of tokens in one atomic step on one network. [2d]
+- [ ] (LATER) Send a basket of tokens in one atomic step on one network. (Requires all tokens already in a managed proxy contract.)
 - [ ] ***ALWAYS*** also gather, display and record prices in terms of the user's unit of fiscal accounting (e.g. USD, CAD, EUR, JPY, etc. — for test networks, have a tUSD, tCAD, etc.)
 - [ ] In a single verifiable step, send a basket of tokens across multiple networks.
 
