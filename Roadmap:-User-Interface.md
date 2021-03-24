@@ -25,6 +25,10 @@ This is the simplest “DApp” ([124](https://gitlab.com/mukn/glow/-/issues/124
 - [ ] zoom or hover on DApp to see its source
 - [ ] DApp Market
 
+### Accounting
+- [ ] Offer a view of the user's current assets in various forms
+- [ ] Warn users if they have insufficient funds for their intended action
+- [ ] Account for unrealized outstanding commitments in determining whether the user has sufficient funds.
 
 ### UI Context
 - [ ] Copy/paste, Drag&drop
