@@ -23,7 +23,7 @@ TODO: Turn that into a table with some quick capabilities/scores, and/or some mo
 - [DeepSEA/Blockchain](%7cCompetition/DeepSEA/Blockchain) from CertiK
 - [Dovetail](%7cCompetition/Dovetail) from TIBCO
 - [Enigma](%7cCompetition/Enigma) from Enigma
-- [Fe](%7cCompetition/Fe)
+- [Fe](%7cCompetition/Fe) from the Ethereum Foundation
 - [Fluence](%7cCompetition/Fluence) from Fluence
 - [Ink!](%7cCompetition/Ink!) from Parity / PolkaDot
 - [Lexon](%7cCompetition/Lexon) from Lexon
@@ -32,6 +32,7 @@ TODO: Turn that into a table with some quick capabilities/scores, and/or some mo
 - [Marlowe](%7cCompetition/Marlowe) from Cardano
 - [Michelson](%7cCompetition/Michelson) from Tezos
 - [Motoko](%7cCompetition/Motoko) from Dfinity
+- [Move](%7cCompetition/Move) from Diem (formerly Libra)
 - [Pact](%7cCompetition/Pact) from Kadena
 - [Plutus](%7cCompetition/Plutus) from Cardano
 - [radicle](%7cCompetition/radicle) from Radicle
