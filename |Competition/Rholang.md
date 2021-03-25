@@ -9,4 +9,4 @@ Pros:
 
 Cons:
 - It is the wrong level of abstraction. Slightly too high for a VM. Significantly too low for smart contract programming.
-- Semantically, it is very close to a "intermediate language" like [Scilla](%7cCompetition%3a Scilla), but extra lower-level manual administration.
+- Semantically, it is very close to a "intermediate language" like [Scilla](%7cCompetition/Scilla), but extra lower-level manual administration.
