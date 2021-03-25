@@ -156,6 +156,10 @@ Other non-Lisp types of interest?
 
 * [100 Must-Read NLP Papers](https://github.com/mhagiwara/100-nlp-papers)
 
+### Lightweight formal methods
+
+* [fuzzing smart contract compilers](https://blog.trailofbits.com/2021/03/23/a-year-in-the-life-of-a-compiler-fuzzing-campaign/)
+
 ## Blockchain Projects to Integrate With
 
 ### Kadena
