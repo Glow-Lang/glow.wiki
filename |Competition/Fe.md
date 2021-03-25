@@ -4,4 +4,5 @@ Pros:
 - safer than the previous low-level languages for smart contracts
 
 Cons:
-- Still only for smart contracts, only for Ethereum
+- Only for smart contracts, not interactions
+- Only for Ethereum
