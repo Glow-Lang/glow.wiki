@@ -1,21 +1,16 @@
-[Home](home)
-
-[Roadmap](Roadmap):
-- [Backends](Roadmap/Backends)
-- [Developer Interface](Roadmap/Developer Interface)
-- [Economic Optimization](Roadmap/Economic Optimization)
-- [Formal Verification](Roadmap/Formal Verification)
-- [Language Features](Roadmap/Language Features)
-- [Runtime](Roadmap/Runtime)
-- [Tooling](Roadmap/Tooling)
-- [User Interface](Roadmap/User Interface)
-- [Wallet](Roadmap/Wallet)
-
-[Competition](%7cCompetition)
-
-[Background](%7cBackground/Alacrity)
-
-[Resources](%7cResources)
-
-Other:
+[Home](home) <br>
+[Roadmap](Roadmap): <br>
+- [Backends](Roadmap/Backends) <br>
+- [Developer Interface](Roadmap/Developer Interface) <br>
+- [Economic Optimization](Roadmap/Economic Optimization) <br>
+- [Formal Verification](Roadmap/Formal Verification) <br>
+- [Language Features](Roadmap/Language Features) <br>
+- [Runtime](Roadmap/Runtime) <br>
+- [Tooling](Roadmap/Tooling) <br>
+- [User Interface](Roadmap/User Interface) <br>
+- [Wallet](Roadmap/Wallet) <br>
+[Competition](%7cCompetition) <br>
+[Background](%7cBackground/Alacrity) <br>
+[Resources](%7cResources) <br>
+Other: <br>
 - [Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)
