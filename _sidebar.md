@@ -1,16 +1,18 @@
-[Home](home) <br>
-[Roadmap](Roadmap)
-<span style="padding-left: 5em; text-indent: 5em; margin-left: 5em;">[Backends](Roadmap/Backends)</span> <br>
-[Developer Interface](Roadmap/Developer Interface) <br>
-[Economic Optimization](Roadmap/Economic Optimization) <br>
-[Formal Verification](Roadmap/Formal Verification) <br>
-[Language Features](Roadmap/Language Features) <br>
-[Runtime](Roadmap/Runtime) <br>
-[Tooling](Roadmap/Tooling) <br>
-[User Interface](Roadmap/User Interface) <br>
-[Wallet](Roadmap/Wallet)</div> <br>
-[Competition](%7cCompetition) <br>
-[Background](%7cBackground/Alacrity) <br>
-[Resources](%7cResources) <br>
-Other:
-<span style="padding-left: 5em;">[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</span>
+<dl>
+<dh>[Home](home)</dh>
+<dh>[Roadmap](Roadmap)</dh>
+<dt>[Backends](Roadmap/Backends)</dt>
+<dt>[Developer Interface](Roadmap/Developer Interface)</dt>
+<dt>[Economic Optimization](Roadmap/Economic Optimization)</dt>
+<dt>[Formal Verification](Roadmap/Formal Verification)</dt>
+<dt>[Language Features](Roadmap/Language Features)</dt>
+<dt>[Runtime](Roadmap/Runtime)</dt>
+<dt>[Tooling](Roadmap/Tooling)</dt>
+<dt>[User Interface](Roadmap/User Interface)</dt>
+<dt>[Wallet](Roadmap/Wallet)</div></dt>
+<dh>[Competition](%7cCompetition)</dh>
+<dh>[Background](%7cBackground/Alacrity)</dh>
+<dh>[Resources](%7cResources)</dh>
+<dh>Other:</dh>
+<dt>[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</dt>
+</dl>
