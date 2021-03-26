@@ -1,6 +1,6 @@
 [Home](home) <br>
-[Roadmap](Roadmap) <br>
-<div style="left-margin: 5em;">
+[Roadmap](Roadmap)
+<div style="margin-left: 5em;">
 [Backends](Roadmap/Backends) <br>
 [Developer Interface](Roadmap/Developer Interface) <br>
 [Economic Optimization](Roadmap/Economic Optimization) <br>
@@ -13,5 +13,5 @@
 [Competition](%7cCompetition) <br>
 [Background](%7cBackground/Alacrity) <br>
 [Resources](%7cResources) <br>
-Other: <br>
-<div style="left-margin: 5em;">[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</div>
+Other:
+<div style="margin-left: 5em;">[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</div>
