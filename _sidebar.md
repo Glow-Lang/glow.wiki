@@ -1,6 +1,6 @@
 [Home](home) <br>
 [Roadmap](Roadmap)
-<div style="padding-left: 5em; text-indent: 5em; margin-left: 5em;">[Backends](Roadmap/Backends)</div> <br>
+<span style="padding-left: 5em; text-indent: 5em; margin-left: 5em;">[Backends](Roadmap/Backends)</span> <br>
 [Developer Interface](Roadmap/Developer Interface) <br>
 [Economic Optimization](Roadmap/Economic Optimization) <br>
 [Formal Verification](Roadmap/Formal Verification) <br>
@@ -13,5 +13,4 @@
 [Background](%7cBackground/Alacrity) <br>
 [Resources](%7cResources) <br>
 Other:
-<div style="padding-left: 5em;">[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</div>
-
+<span style="padding-left: 5em;">[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)</span>
