@@ -1,4 +1,5 @@
 [Home](home)
+
 [Roadmap](Roadmap):
 - [Backends](Roadmap/Backends)
 - [Developer Interface](Roadmap/Developer Interface)
@@ -9,8 +10,12 @@
 - [Tooling](Roadmap/Tooling)
 - [User Interface](Roadmap/User Interface)
 - [Wallet](Roadmap/Wallet)
+
 [Competition](%7cCompetition)
+
 [Background](%7cBackground/Alacrity)
+
 [Resources](%7cResources)
+
 Other:
 - [Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)
