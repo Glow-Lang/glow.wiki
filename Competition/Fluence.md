@@ -2,4 +2,4 @@
 
 It is not at all (so far) a DApp programming language. Rather, it is itself a magnificent DApp. Very well done by competent people, Fluence uses crypto-economic incentives to decentralize cloud computation.
 
-See their language Aquamarine...
+See their language [Aquamarine](https://github.com/fluencelabs/aquamarine) (see its [demo](https://github.com/fluencelabs/aqua-demo))

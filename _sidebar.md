@@ -11,8 +11,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Wallet](Roadmap/Wallet)</div><br>
 <b>[Competition](Competition)</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[...](Competition)</b></div><br>
-<b>[Background]()</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Alacrity](Background/Alacrity)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Resources](Background/Resources)</b><br>
+<b>[Bibliography](Bibliography)</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Alacrity](Bibliography/Alacrity)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Blockchains](Bibliography/Blockchains)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cryptography](Bibliography/Cryptography)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Formal Methods](Bibliography/Formal Methods)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Language Design](Bibliography/Language Design)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Publishing](Bibliography/Publishing)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Tooling](Bibliography/Tooling)<br>
 <b>[Other]()</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)

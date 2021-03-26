@@ -1,5 +1,7 @@
 [Plutus](https://cardanodocs.com/technical/plutus/introduction/) is the smart contract language for Cardano.
 
+See [source code](https://github.com/input-output-hk/plutus).
+
 Pros:
 - It is a richly statically typed functional language developed by IOHK.
 - It can use Haskell as a metalanguage to write applications in which most of the application is run off-chain but some parts are run in a contract.

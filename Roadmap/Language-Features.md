@@ -57,3 +57,6 @@
 ### Optimizations
 - [ ] Select when to merklize data structures or not.
 - [ ] Better code generator that has a model of the structure of the Ethereum stack.
+
+### TODO
+- [ ] Integrate any relevant information from Alacrity archive: [language scope](https://github.com/AlacrisIO/alacrity/blob/master/archive/language-scope.md)
