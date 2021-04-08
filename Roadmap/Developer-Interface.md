@@ -43,7 +43,7 @@ Can operators fix issues in Production?
 - [ ] Running an interaction with debugging enabled from the start
 - [ ] Enabling the debugger in the middle of an interaction
 - [ ] Source-level debugging at many language levels
-- [ ] Runtime debugging (SLIME and/or language server)
+- [ ] Runtime debugging (SLIME and/or LSP language server)
 - [ ] Replaying previous traces
 - [ ] Intervene in ongoing live interaction.
 - [ ] Zooming in or out of traces (recompute if needed)
