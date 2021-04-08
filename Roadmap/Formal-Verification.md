@@ -42,11 +42,11 @@ The programmer may specify additional application-dependent invariants of his ow
 - [ ] Prevent bad behavior from reentrancy.
 - [ ] Ensure that transactions are guarded by the proper access control
 - [ ] Atomicity of compound transactions
-- [ ] Balance preservation
+- [ ] Balance preservation: resources behave linearly, aren't created or destroyed outside specific events.
+- [ ] Cheat-resistance: there isn't a backdoor allowing someone to grab more than accounted for in the application model.
 - [ ] Liquidity: you can always take your money away.
 - [ ] Fairness: all contract participants have the opportunity to participate
-- [ ] Cheat-resistance
-- [ ] Stability of a stable checking. Not resistant to someone who can predict future fluctuations.
+- [ ] Stability within economic hypotheses: if the prices remain within input range, no participant can extract or lose value outside output range (Not resistant to someone who can predict future fluctuations outside the assumed range.)
 
 ### Low-level properties better than competition
 - [ ] Compute worst case execution times, gas expenses.
