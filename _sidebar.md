@@ -12,7 +12,7 @@
 <b>[Competition](Competition)</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[...](Competition)</b></div><br>
 <b>[Bibliography](Bibliography)</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Alacrity](Bibliography/Alacrity)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[*Glow*](Bibliography/Glow)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Blockchains](Bibliography/Blockchains)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Cryptography](Bibliography/Cryptography)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Formal Methods](Bibliography/Formal Methods)<br>

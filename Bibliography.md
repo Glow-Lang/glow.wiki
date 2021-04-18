@@ -3,7 +3,7 @@
 "You can save hours reading papers with months of hard work on your project."
 
 Here is a Bibliography on background information, organized in a few broad themes:
-* [Alacrity](Bibliography/Alacrity), the direct predecessor to *Glow*
+* [*Glow*](Bibliography/Glow) itself, and previous related work.
 * [Blockchains](Bibliography/Blockchains), and Blockchain technology in general
 * [Cryptography](Bibliography/Cryptography) primitives and protocols
 * [Formal Methods](Bibliography/Formal Methods), every systematic way to make software safer
