@@ -1,5 +1,5 @@
 ### Competition to Decentralized Messaging
-* Decentralized(?): [SmokeSignal](https://smokesignal.eth.link/) [Diaspora](https://diasporafoundation.org/), [Minds](https://Minds.com)...
+* Decentralized(?): [SmokeSignal](https://smokesignal.eth.link/), [Diaspora](https://diasporafoundation.org/), [Minds](https://Minds.com)...
 * Federated and self-served: [Scuttlebutt](https://Scuttlebutt.nz)
 * Federated with servers: [Pleroma](https://pleroma.social/), [Mastodon](https://mastodon.social)
 * Centralized metadata: [Signal](https://signal.org)
