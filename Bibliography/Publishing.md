@@ -1,7 +1,7 @@
 ### Competition to Decentralized Messaging
 * Decentralized(?): [SmokeSignal](https://smokesignal.eth.link/), [Diaspora](https://diasporafoundation.org/), [Minds](https://Minds.com)...
 * Federated and self-served: [Scuttlebutt](https://Scuttlebutt.nz)
-* Federated with servers: [Pleroma](https://pleroma.social/), [Mastodon](https://mastodon.social)
+* Federated with servers: [Pleroma](https://pleroma.social/), [Mastodon](https://mastodon.social), [Matrix](https://matrix.org/)
 * Centralized metadata: [Signal](https://signal.org)
 * Completely centralized: [MeWe](https://mewe.com), [Parler](https://parler.com), [Gab](https://gab.com), [Dreamwidth](https://www.dreamwidth.org/)
 * To look: [hive.blog](https://hive.blog), [Flote](https://flote.app/), [Hubzilla](https://zotlabs.org/page/hubzilla/hubzilla-project), [Element.io](https://element.io/), [Session](https://getsession.org), [Spritely](https://spritelyproject.org/), [Sphinx.Chat](https://sphinx.chat/), etc.
