@@ -4,6 +4,8 @@ Our domain specific language, *Glow*, was designed chiefly by our Co-Founder Fra
 formerly a researcher in Programming Language Semantics and Distributed Systems.
 
 ## Publications on *Glow* itself
+François-René Rideau, [“Security through Clarity”](https://glow-lang.org/talks/security-through-clarity-2021/), OWASP NYC Meetup, 2021.
+
 Eric Czuleger, [“Bringing *Glow* on Cardano”](https://iohk.io/en/blog/posts/2021/02/26/bringing-glow-to-cardano/), Interview with François-René Rideau on the IOHK Blog, 2021.
 
 François-René Rideau, [“Simple Formally Verified DApps—and not just Smart Contracts”](https://mukn.io/ethcc2020/), EthCC[3], 2020.
