@@ -14,7 +14,11 @@
     the user will profit from using the DApp if the other users cooperate,
     which they are also interested in doing if *their* valuations verify
     the suitable complementary hypotheses
-    (e.g. seller vs buyer has opposite utility functions for the given quantity of cash vs the item sold)
+    (e.g. seller vs buyer has opposite utility functions for the given quantity of cash vs the item sold).
+    At the very least, each participant must receive
+    *something* out of the interaction, or else
+    its incentive structures are wrong and
+    some participant can be expected to defect.
 - [ ] *Cooperation*: Formally verify the difference between cooperative flows that can use state channels
       and adversarial flows that must use a censorship-resistant blockchain
       (or side chain *market*, if a single operator can be adversarial)
