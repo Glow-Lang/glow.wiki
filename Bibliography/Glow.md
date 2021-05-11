@@ -12,6 +12,10 @@ François-René Rideau, [“Simple Formally Verified DApps—and not just Smart 
 
 François-René Rideau, [“*Glow* Whitepaper”](https://j.mp/GlowWhitepaper2020), January 2020.
 
+## Current related Projects by the *Glow* authors
+
+François-René Rideau et al., [Durabo: Unstoppable Message Feeds](https://j.mp/Durabo2021), 2021
+
 ## *Glow*'s predecessor: Alacrity
 
 Alacrity was the first DApp language designed by
