@@ -57,6 +57,7 @@
 * Interactive help for Ethereum:
   [Go Ethereum gitter](https://gitter.im/ethereum/go-ethereum),
   [Ethereum Magicians](https://ethereum-magicians.org/top/all)...
+* [EVM illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf)
 
 ### Algorand
 * See the original whitepaper,
