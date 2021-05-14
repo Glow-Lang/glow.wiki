@@ -33,31 +33,40 @@
   [New Bitcoin Cash Opcode Shows an Onchain Game of Chess is Possible](https://news.bitcoin.com/new-bitcoin-cash-opcode-shows-an-onchain-game-of-chess-is-possible/)
 
 ### Ethereum
-* [Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf),
-  [EtherVM](https://ethervm.io/).
-* [Jello Paper](https://jellopaper.org/evm/),
+* EVM 101: 
+  [Deconstructing a solidity contract](https://blog.zeppelin.solutions/deconstructing-a-solidity-contract-part-ii-creation-vs-runtime-6b9d60ecb44c),
+  [EVM illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf). 
+* Specifications: 
+  [Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf),
   [KEVM: Semantics of EVM in K](https://github.com/kframework/evm-semantics),
-* Contracts in EVM:
-  [opcodes](https://ethereum.stackexchange.com/questions/119/what-opcodes-are-available-for-the-ethereum-evm),
-  [old Ethereum block hashes](https://github.com/amiller/ethereum-blockhashes),
-  [Zeppelin: deconstructing a solidity contract](https://blog.zeppelin.solutions/deconstructing-a-solidity-contract-part-ii-creation-vs-runtime-6b9d60ecb44c),
-  [Proxy libraries](https://blog.zeppelin.solutions/proxy-libraries-in-solidity-79fbe4b970fd),
-  [DelegateProxy](https://blog.gnosis.pm/solidity-delegateproxy-contracts-e09957d0f201),
-  [Security Audit by QuantStamp](https://quantstamp.com/start),
-  [Towards verifying ethereum smart contract bytecode in Isabelle/HOL](https://dl.acm.org/citation.cfm?doid=3176245.3167084),
-  [the Parity Light Protocol](https://wiki.parity.io/The-Parity-Light-Protocol-%28PIP%29)
-  (PR for similar light client functionality [in geth](https://github.com/ethereum/go-ethereum/pull/16534/files)),
+  [Jello Paper](https://jellopaper.org/evm/),
+  [EVM reference (opcodes, contract behaviour, memory layout)](https://ethervm.io/),
+  [opcodes cheatlist](https://ethereum.stackexchange.com/questions/119/what-opcodes-are-available-for-the-ethereum-evm).
+* Tooling:
+  [EVM decompiler by EtherVM](https://ethervm.io/decompile),
   [Consensys Labs' Ethereum developer tools list](https://github.com/ConsenSysLabs/ethereum-developer-tools-list),
   [Solium, linter and formatter for Solidity](https://github.com/duaraghav8/solium),
   [Ethertrust, analysis tool for smart contracts](https://www.netidee.at/ethertrust),
-  [The Challenges of Building Ethereum Infrastructure](https://medium.com/@lopp/the-challenges-of-building-ethereum-infrastructure-87e443e47a4b),
-* [pirapira's efforts](https://github.com/pirapira/ethereum-formal-verification-overview/blob/master/README.md) including
+* Formal Verification and Correctness in Smart Contracts: [pirapira's efforts](https://github.com/pirapira/ethereum-formal-verification-overview/blob/master/README.md) including
   [eth-isabelle](https://github.com/pirapira/eth-isabelle) and
-  [Bamboo](https://github.com/cornellblockchain/bamboo).
+  [Bamboo](https://github.com/cornellblockchain/bamboo),
+  [Towards verifying ethereum smart contract bytecode in Isabelle/HOL](https://dl.acm.org/citation.cfm?doid=3176245.3167084).
+* Proxying:
+  [Proxy libraries](https://blog.zeppelin.solutions/proxy-libraries-in-solidity-79fbe4b970fd),
+  [DelegateProxy](https://blog.gnosis.pm/solidity-delegateproxy-contracts-e09957d0f201).
+* Security:
+  [Security Audit by QuantStamp](https://quantstamp.com/start).
+* Infra / Production:
+  [The Challenges of Building Ethereum Infrastructure](https://blog.lopp.net/the-challenges-of-building-ethereum-infrastructure/).
+* Protocols:
+  [Light Ethereum Subprotocol (LES)](https://github.com/ethereum/devp2p/blob/master/caps/les.md),
+  [the Parity Light Protocol](https://github.com/ethereum/devp2p/blob/master/caps/pip.md),
+  (PR for similar light client functionality [in geth](https://github.com/ethereum/go-ethereum/pull/16534/files)).
 * Interactive help for Ethereum:
   [Go Ethereum gitter](https://gitter.im/ethereum/go-ethereum),
-  [Ethereum Magicians](https://ethereum-magicians.org/top/all)...
-* [EVM illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf)
+  [Ethereum Magicians](https://ethereum-magicians.org/top/all).
+* Misc:
+  [old Ethereum block hashes](https://github.com/amiller/ethereum-blockhashes).
 
 ### Algorand
 * See the original whitepaper,
