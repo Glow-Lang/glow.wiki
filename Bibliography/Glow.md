@@ -16,6 +16,8 @@ François-René Rideau, [“*Glow* Whitepaper”](https://j.mp/GlowWhitepaper202
 
 François-René Rideau et al., [Durabo: Unstoppable Message Feeds](https://j.mp/Durabo2021), 2021
 
+François-René Rideau et al., [AVOUM: Account View On-top-of UTXO Model](https://j.mp/AVOUM_F5), 2021
+
 ## *Glow*'s predecessor: Alacrity
 
 Alacrity was the first DApp language designed by
