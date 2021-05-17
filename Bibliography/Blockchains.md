@@ -41,7 +41,8 @@
   [KEVM: Semantics of EVM in K](https://github.com/kframework/evm-semantics),
   [Jello Paper](https://jellopaper.org/evm/),
   [EVM reference (opcodes, contract behaviour, memory layout)](https://ethervm.io/),
-  [opcodes cheatlist](https://ethereum.stackexchange.com/questions/119/what-opcodes-are-available-for-the-ethereum-evm).
+  [opcodes / memory layout cheatlist](https://ethereum.stackexchange.com/questions/119/what-opcodes-are-available-for-the-ethereum-evm),
+  [memory layout](https://docs.soliditylang.org/en/v0.8.4/internals/layout_in_storage.html).
 * Tooling:
   [EVM decompiler by EtherVM](https://ethervm.io/decompile),
   [Consensys Labs' Ethereum developer tools list](https://github.com/ConsenSysLabs/ethereum-developer-tools-list),
