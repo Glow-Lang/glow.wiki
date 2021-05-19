@@ -1,0 +1,1 @@
+Snarky compiles to zkSNARKs. I'm excited about the idea, but I admit I haven't looked deep into it. Probably a great lower-level language to target from a higher-level language.
