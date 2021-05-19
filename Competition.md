@@ -26,6 +26,7 @@ TODO: Turn that into a table with some quick capabilities/scores, and/or some mo
 - [Fe](Competition/Fe) from the Ethereum Foundation
 - [Fluence](Competition/Fluence) from Fluence
 - [Ink!](Competition/Ink!) from Parity / PolkaDot
+- [Juvix](Competition/Juvix) from Juvix (on Tezos)
 - [Lexon](Competition/Lexon) from Lexon
 - [Liquidity](Competition/Liquidity) from OCamlPro (on Tezos)
 - [Mainframe OS](Competition/Mainframe OS) from Mainframe OS
