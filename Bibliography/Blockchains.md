@@ -69,9 +69,6 @@
 * Misc:
   [old Ethereum block hashes](https://github.com/amiller/ethereum-blockhashes).
 
-### Cardano
-* [Plutus Haddocks](https://playground.plutus.iohkdev.io/tutorial/haddock/index.html)
-
 ### Algorand
 * See the original whitepaper,
   [Vault](https://eprint.iacr.org/2018/269.pdf),
@@ -124,6 +121,9 @@ See [Competition](/Competition) for Smart Contract languages. See particularly: 
 * [Cosmos Inter-Blockchain Communication (IBC) Protocol](https://cosmos.network/docs/spec/ibc/).
 
 ## Layer 2
+
+### Cardano
+* [Plutus Haddocks](https://playground.plutus.iohkdev.io/tutorial/haddock/index.html)
 
 ### Atomic swaps
 * [Ethereum atomic swaps with Bitcoin and most other coins, about to hit release](https://www.reddit.com/r/ethereum/comments/865e0l/ethereum_atomic_swaps_with_bitcoin_and_most_other/),
