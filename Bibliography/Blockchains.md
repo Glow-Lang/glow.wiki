@@ -69,6 +69,9 @@
 * Misc:
   [old Ethereum block hashes](https://github.com/amiller/ethereum-blockhashes).
 
+### Cardano
+* [Plutus Haddocks](https://playground.plutus.iohkdev.io/tutorial/haddock/index.html)
+
 ### Algorand
 * See the original whitepaper,
   [Vault](https://eprint.iacr.org/2018/269.pdf),
