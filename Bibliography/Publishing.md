@@ -1,3 +1,5 @@
+Our [Durabo](https://j.mp/Durabo2021) project plans to replace these.
+
 ## Competition to Decentralized Messaging
 * Decentralized(?): [SmokeSignal](https://smokesignal.eth.link/), [Diaspora](https://diasporafoundation.org/), [Minds](https://Minds.com)...
 * Federated and self-served: [Scuttlebutt](https://Scuttlebutt.nz)
