@@ -61,7 +61,9 @@ and the CLI use JSON over HTTP (JSON-RPC?) to communicate with a simple
 
 The main reason for this is that we need a "server" to communicate with
 the consensus. (Is this correct? Is there any reasonable way for JS in
-the browser to effectively communicate with a blockchain?)
+the browser to effectively communicate with a blockchain?) Another is
+that if we want to store secret keys in `ssh-agent` or `gpg-agent`, we
+will need to run where it is running.
 
 ### Engine
 
