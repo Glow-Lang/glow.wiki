@@ -152,6 +152,17 @@ to Postgres. I don't believe this will be difficult for our application.
 Do we want a database abstraction layer to allow running in either a CLI
 or a stand-alone GUI?
 
+### Migrations
+
+In any scenario except the one where we continue to use the current LevelDB
+storage, we will have the issue of whether and how to migrate current Glow
+contacts to the new system. My feeling is that it should be automatic, but
+that implementing it is a lower priority than essentially all other features.
+
+We must also think about future migrations and schema changes. These are
+not difficult problems, but require thought and work usually specific to
+a particular engine.
+
 ## Upcoming non-contact UI requirements
 
 Our Milestone 3 Deliverables include UIs for not just asset transfer,
