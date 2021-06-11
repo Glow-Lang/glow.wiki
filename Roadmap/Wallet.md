@@ -46,6 +46,7 @@ A wallet is pointless if addresses are unintelligible gibberish that you can nev
   - [BIP32](https://en.bitcoin.it/wiki/BIP_0032) / [BIP39](https://en.bitcoin.it/wiki/BIP_0039) / [BIP43](https://en.bitcoin.it/wiki/BIP_0043) / [BIP44](https://en.bitcoin.it/wiki/BIP_0044) HD wallet
   - [HD wallet in Ethereum](https://wolovim.medium.com/ethereum-201-hd-wallets-11d0c93c87f7)
   - [ ] What do Cardano wallets use? What if we need extensions for e.g. our tagging support? [CIP-3](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0003/CIP-0003.md) (using [ed25519-bip32](https://github.com/input-output-hk/adrestia/raw/master/user-guide/static/Ed25519_BIP.pdf) ([rs](https://docs.rs/ed25519-bip32/))) / [CIP-5](https://github.com/cardano-foundation/CIPs/blob/master/CIP-0005/CIP-0005.md) / [CIP-1852](https://github.com/cardano-foundation/CIPs/blob/master/CIP-1852/CIP-1852.md) / [EMIP-3](https://github.com/Emurgo/EmIPs/blob/master/specs/emip-003.md) ([in JS](https://github.com/Emurgo/emip3js/packages/47615)) [Edge API](https://input-output-hk.github.io/cardano-wallet/api/edge/) (as used by Daedalus)
+- [ ] Support [CAIP-50](https://github.com/ChainAgnostic/CAIPs/pull/50) and such?
 - [ ] Backend to import and export (part) of the list of contact entries
   - [ ] Identify relevant standards?
   - [ ] What are the relevant opensource applications? Mozilla? GNOME? KDE?

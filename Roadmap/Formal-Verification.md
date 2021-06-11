@@ -21,8 +21,12 @@
     some participant can be expected to defect.
 - [ ] *Cooperation*: Formally verify the difference between cooperative flows that can use state channels
       and adversarial flows that must use a censorship-resistant blockchain
-      (or side chain *market*, if a single operator can be adversarial)
-- [ ] We must document what exactly we verify
+      (or side chain *market*, if a single operator can be adversarial).
+- [ ] We must document what exactly we verify.
+
+These ought to be consequences of the above already:
+- [ ] No withdrawal during the first transaction, or the recipient got something for nothing,
+      that the first participant loses.
 
 ### Logic Model for User-Defined High-level Properties Original to Glow
 The programmer may specify additional application-dependent invariants of his own to the interaction.
