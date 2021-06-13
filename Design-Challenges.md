@@ -1,4 +1,4 @@
-There are language *design* tasks that we are confronting in the near term.
+There are language *design* tasks that we are confronting in the near term. Or maybe there should be a wiki category `Design` or `Design Challenge` where each of the below has its own page?
 
 ## Choice
 Designing how best to express `choice` where one of many different kinds
