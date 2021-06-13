@@ -9,8 +9,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Tooling](Roadmap/Tooling)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[User Interface](Roadmap/User Interface)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Wallet](Roadmap/Wallet)</div><br>
-<b>[Competition](Competition)</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[...](Competition)</b></div><br>
+<b>[Design](Design)</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[...](Design)</b></div><br>
 <b>[Bibliography](Bibliography)</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[*Glow*](Bibliography/Glow)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Blockchains](Bibliography/Blockchains)<br>

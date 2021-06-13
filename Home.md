@@ -8,7 +8,8 @@ how a developer might straightforwardly write that contract by hand in Solidity.
 
 *Glow*'s official website is [Glow-Lang.org](https://glow-lang.org). See the official [Glow documentation](https://glow-lang.org/docs/index.html), or the original [Glow Whitepaper](https://j.mp/GlowWhitepaper2020).
 
-We intend to improve our language along many dimensions. See our [Roadmap](Roadmap).
+We intend to improve our language along many dimensions. See our [Roadmap](Roadmap),
+or the [Design](Design) challenges we face.
 
 This Wiki also includes brief notes about our [Competition](Competition), and a [Bibliography](Bibliography) on topics broadly relevant to Glow development.
 
