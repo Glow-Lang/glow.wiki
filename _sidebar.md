@@ -10,7 +10,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[User Interface](Roadmap/User Interface)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Wallet](Roadmap/Wallet)</div><br>
 <b>[Design](Design)</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[...](Design)</b></div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Choice](Design/Choice)</b></div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Annotations](Design/Annotations)</b></div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Shared-State](Design/Shared-State)</b></div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[VM](Design/VM)</b></div><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Incentives](Design/Incentives)</b></div><br>
 <b>[Bibliography](Bibliography)</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[*Glow*](Bibliography/Glow)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Blockchains](Bibliography/Blockchains)<br>
