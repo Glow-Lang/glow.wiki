@@ -19,10 +19,9 @@
 * Tufte on visual presentations
 
 ### Documentation
-
 * [The documentation system, by David Laing](https://documentation.divio.com/)
-
 
 ## To Sort
 * [Loyc](http://loyc.net/), Language-of-your-choice
 * [Obliq](https://en.wikipedia.org/wiki/Obliq) had an interesting type-system for its objects, maybe relevant.
+* [Great Works in Programming Languages](https://www.cis.upenn.edu/~bcpierce/courses/670Fall04/GreatWorksInPL.shtml)
