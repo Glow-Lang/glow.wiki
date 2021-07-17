@@ -85,7 +85,6 @@ François-René Rideau, [“XCVB: an eXtensible Component Verifier and Builder f
 Jay McCarthy and Shriram Krishnamurthi, [“Cryptographic Protocol Explication and End-Point Projection”](https://cs.brown.edu/~sk/Publications/Papers/Published/mk-crypto-prot-expl-epp/paper.pdf), European Symposium on Research in Computer Security, 2008.
 
 de Moura L., Bjørner N. (2008) [“Z3: An Efficient SMT Solver”](https://www.semanticscholar.org/paper/Proofs-and-Refutations%2C-and-Z3-Moura-Bjørner/d8d908746055001b2ae01112bdfe9040780fdf31?p2df). In: Ramakrishnan C.R., Rehof J. (eds) Tools and Algorithms for the Construction and Analysis of Systems. TACAS 2008. Lecture Notes in Computer Science, vol 4963.
-- https://www.semanticscholar.org/paper/Proofs-and-Refutations%2C-and-Z3-Moura-Bjørner/d8d908746055001b2ae01112bdfe9040780fdf31?p2df 
 
 Jay McCarthy, Joshua Guttman, John Ramsdell, and Shriram Krishnamurthi, [“Compiling Cryptographic Protocols for Deployment on the Web”](http://cs.brown.edu/~sk/Publications/Papers/Published/mgrk-comp-crypto-prot-depl-web/paper.pdf), International World Wide Web Conference, 2007.
 
