@@ -23,3 +23,7 @@ A choice {} between several actions, by potentially different participants.
 Opening the contract to anyone with ForAllParticipant.
 Explicit timeout handling by comparing currentTime() to a deadline.
 Recursion with let rec.
+
+
+[**Closing**](https://gitlab.com/mukn/glow/-/blob/master/dapps/buy_sig.glow)
+
