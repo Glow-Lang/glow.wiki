@@ -1,1 +1,3 @@
-# Simple DApps Written in Glow
+# Some Simple DApps Written in *Glow*
+
+
