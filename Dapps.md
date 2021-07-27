@@ -13,7 +13,7 @@ The second is the deposit by participant B followed by both withdrawals. The wit
 To protect the first participant, in case the second one fails to deposit his basket, a timeout will automatically be added, that allows them to withdraw the basket they have deposited into the interaction. These automatically added timeouts ensure that the interaction is either completed or aborted, but not stuck forever waiting.
 
 So far, Glow only directly supports swaps between assets on a same blockchain, and wrappers have to be used to trade assets on other blockchains.
-```
+
 
 [**Crowdfunding**](https://gitlab.com/mukn/glow/-/blob/master/dapps/crowdfunding.glow)
 
