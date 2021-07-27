@@ -17,6 +17,7 @@ So far, Glow only directly supports swaps between assets on a same blockchain, a
 
 [**Crowdfunding**](https://gitlab.com/mukn/glow/-/blob/master/dapps/crowdfunding.glow)
 
+'''''
 This application illustrates several principles not in the previous application:
 Defining an algebraic data type to encode a choice of actions taken in the DApp.
 A choice {} between several actions, by potentially different participants.
