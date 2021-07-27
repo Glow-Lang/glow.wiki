@@ -3,7 +3,7 @@
 
 [**Asset Swap**](https://gitlab.com/mukn/glow/-/blob/master/dapps/asset_swap.glow)
 
-In the Asset Swap example, a function swap is defined that exchanges two baskets of assets between two participants. It can be called with an expression: 
+In this example, a function swap is defined that exchanges two baskets of assets between two participants. It can be called with an expression: 
 
 swap(alice, {ETH: 10}, bob, {DAI: 2084}) 
 
@@ -15,4 +15,11 @@ To protect the first participant, in case the second one fails to deposit his ba
 So far, Glow only directly supports swaps between assets on a same blockchain, and wrappers have to be used to trade assets on other blockchains.
 ```
 
-[Crowdfunding](https://gitlab.com/mukn/glow/-/blob/master/dapps/crowdfunding.glow)
+[**Crowdfunding**](https://gitlab.com/mukn/glow/-/blob/master/dapps/crowdfunding.glow)
+
+This application illustrates several principles not in the previous application:
+Defining an algebraic data type to encode a choice of actions taken in the DApp.
+A choice {} between several actions, by potentially different participants.
+Opening the contract to anyone with ForAllParticipant.
+Explicit timeout handling by comparing currentTime() to a deadline.
+Recursion with let rec.
