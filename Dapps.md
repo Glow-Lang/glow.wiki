@@ -25,5 +25,5 @@ Explicit timeout handling by comparing currentTime() to a deadline.
 Recursion with let rec.
 
 
-[**Closing**](https://gitlab.com/mukn/glow/-/blob/master/dapps/buy_sig.glow)
+[**Closing**](https://gitlab.com/mukn/glow/-/blob/master/dapps/buy_sig.glow):  Check the [tutorial](https://gitlab.com/mukn/glow/-/blob/master/dapps/buy_sig.md)
 
