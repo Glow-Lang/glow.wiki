@@ -9,6 +9,8 @@ Cons:
 
 
 
+
+
 See below the Closing contract written in *ink!*, and notice that the number of lines of code is far greater than that of the [same contract written in *Glow*](https://gitlab.com/mukn/glow/-/blob/master/dapps/buy_sig.glow):
 
 
