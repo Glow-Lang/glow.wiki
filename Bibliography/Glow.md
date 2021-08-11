@@ -84,10 +84,6 @@ François-René Rideau, [“XCVB: an eXtensible Component Verifier and Builder f
 
 Jay McCarthy and Shriram Krishnamurthi, [“Cryptographic Protocol Explication and End-Point Projection”](https://cs.brown.edu/~sk/Publications/Papers/Published/mk-crypto-prot-expl-epp/paper.pdf), European Symposium on Research in Computer Security, 2008.
 
-de Moura L., Bjørner N. (2008) [“Z3: An Efficient SMT Solver”](https://www.semanticscholar.org/paper/Proofs-and-Refutations%2C-and-Z3-Moura-Bjørner/d8d908746055001b2ae01112bdfe9040780fdf31?p2df). In: Ramakrishnan C.R., Rehof J. (eds) Tools and Algorithms for the Construction and Analysis of Systems. TACAS 2008. Lecture Notes in Computer Science, vol 4963.
-
 Jay McCarthy, Joshua Guttman, John Ramsdell, and Shriram Krishnamurthi, [“Compiling Cryptographic Protocols for Deployment on the Web”](http://cs.brown.edu/~sk/Publications/Papers/Published/mgrk-comp-crypto-prot-depl-web/paper.pdf), International World Wide Web Conference, 2007.
 
 François-René Rideau, [“Metaprogramming and Free Availability of Sources”](http://fare.tunes.org/articles/ll99/index.en.html), January 1999, originally presented [in French](http://fare.tunes.org/articles/ll99/index.fr.html) at “Autour du Libre 1999”.
-
-F. J. Thayer, J. Herzog, and J. D. Guttman, [“Strand spaces: Proving security protocols correct”](https://www.semanticscholar.org/paper/Strand-Spaces%3A-Proving-Security-Protocols-Correct-Thayer-Herzog/09841df90784429f38b49665acaf1490166ab923?p2df). Journal of Computer Security, vol. 7, no. 2/3, pp. 191-230, 1999.
