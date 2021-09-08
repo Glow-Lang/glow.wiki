@@ -1,7 +1,7 @@
 ### Richer interactions
 - [x] Support for native asset in interaction
 - [x] Interactions with two participants
-- [ ] Multiple asset classes in the same interaction. [#7](https://gitlab.com/mukn/glow/-/issues/7)
+- [x] Multiple asset classes in the same interaction. [#7](https://gitlab.com/mukn/glow/-/issues/7)
 - [ ] Flexible number of asset classes (>3) [#154](https://gitlab.com/mukn/glow/-/issues/154)
 - [ ] Private interaction parameters [#47](https://gitlab.com/mukn/glow/-/issues/47)
 - [ ] Static number of participants greater than two in an interaction.
