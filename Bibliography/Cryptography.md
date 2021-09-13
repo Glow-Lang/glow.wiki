@@ -12,7 +12,7 @@ Not Blockchain-centric
   such that the old committee has no advantage with the new committee?
 
 ### Homomorphic Encryption
-* [zk-SNARKs](Cryptography/zk-SNARKs.md)
+* [zk-SNARKs](Cryptography/zk-SNARKs)
 * STARKs, e.g. from [Starkware](https://starkware.co/)
 * [zkps in 2019](https://www.theblockcrypto.com/post/52004/look-there-where-emerging-use-cases-for-zkps-in-2019)
 * [Reusable Non-Interactive Secure Computation](https://eprint.iacr.org/2018/940.pdf)
