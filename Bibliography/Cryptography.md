@@ -12,6 +12,7 @@ Not Blockchain-centric
   such that the old committee has no advantage with the new committee?
 
 ### Homomorphic Encryption
+* [Mina Protocol - Guide to zk-SNARKs](https://minaprotocol.com/blog/a-guide-to-zk-snarks)
 * SNARKs, e.g. from O(1)labs, ZoKrates, Zoracles, Zcash, ...
 * STARKs, e.g. from [Starkware](https://starkware.co/)
 * [zkps in 2019](https://www.theblockcrypto.com/post/52004/look-there-where-emerging-use-cases-for-zkps-in-2019)
