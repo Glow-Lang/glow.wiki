@@ -1,6 +1,10 @@
 # Formal Methods
 Everything and anything that can help automate making software more correct, more robust, etc.
 
+## Overview
+
+[pressron - Why Writing Correct Software Is Hard](https://pron.github.io/posts/correctness-and-complexity)
+
 ## Social Methods
 ### Discipline
 * [Some thoughts on security after ten years of qmail 1.0 (2007)](https://cr.yp.to/qmail/qmailsec-20071101.pdf)
