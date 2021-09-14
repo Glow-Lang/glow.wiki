@@ -17,3 +17,5 @@
 * [Zcash](https://z.cash/technology/zksnarks/)
   * Uses [Zcash - Bellman](https://github.com/zkcrypto/bellman)
 * [Scipr Lab - libsnark](https://github.com/scipr-lab/libsnark)
+
+TODO: Add a short description for each solution.
