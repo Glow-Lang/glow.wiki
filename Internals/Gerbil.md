@@ -40,14 +40,14 @@ Once you have located the functionality you need,
 you may currently have to consult some varying reference material
 to fully understand its semantics:
 
-- For basic language semantics, you'll want to look at the Scheme standard.
+- For basic language semantics, you'll want to look at the [R5RS Scheme standard](https://schemers.org/Documents/Standards/R5RS/HTML/).
 
 - For elementary data structures (arrays, bytes, byte arrays, etc.),
   and elementary I/O services (file access, paths, threads, etc.),
   you'll want to look at the Gambit documentation.
 
 - For some standard extensions to Scheme, you'll want to look at the SRFI documentation.
-  Note that some SRFIs are builtin to Gerbil
+  Note that some [SRFIs are builtin to Gerbil](https://cons.io/reference/srfi.html)
   (such as [SRFI 26](https://srfi.schemers.org/srfi-26/srfi-26.html)
   for the `cut` macro that is colloquial in Gerbil),
   while others can be loaded from the Gerbil standard library
@@ -56,7 +56,9 @@ to fully understand its semantics:
   Some might not be available in Gerbil (yet).
 
 - For some features specific to Gerbil, and for the Gerbil standard library,
-  you'll want to look at the Gerbil documentation itself.
+  you'll want to look at the [Gerbil documentation](https://cons.io/reference/) itself.
+
+- For features specific to Gambit, you can look at [Gambit's reference](https://www.iro.umontreal.ca/~gambit/doc/gambit.html).
 
 - For features in our libraries, often the best we have is comments in our source code.
 
