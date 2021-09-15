@@ -47,6 +47,13 @@ to fully understand its semantics:
   you'll want to look at the Gambit documentation.
 
 - For some standard extensions to Scheme, you'll want to look at the SRFI documentation.
+  Note that some SRFIs are builtin to Gerbil
+  (such as [SRFI 26](https://srfi.schemers.org/srfi-26/srfi-26.html)
+  for the `cut` macro that is colloquial in Gerbil),
+  while others can be loaded from the Gerbil standard library
+  (such as [SRFI 1](https://srfi.schemers.org/srfi-1/srfi-1.html) for common list functions,
+  or [SRFI 13](https://srfi.schemers.org/srfi-13/srfi-13.html) for common string functions).
+  Some might not be available in Gerbil (yet).
 
 - For some features specific to Gerbil, and for the Gerbil standard library,
   you'll want to look at the Gerbil documentation itself.
