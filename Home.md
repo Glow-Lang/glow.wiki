@@ -10,6 +10,7 @@ how a developer might straightforwardly write that contract by hand in Solidity.
 
 We intend to improve our language along many dimensions. See our [Roadmap](Roadmap),
 or the [Design](Design) challenges we face.
+If you want to participate, read about our [Internals](Internals).
 
 This Wiki also includes brief notes about our [Competition](Competition), and a [Bibliography](Bibliography) on topics broadly relevant to Glow development.
 

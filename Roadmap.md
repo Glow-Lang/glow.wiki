@@ -12,5 +12,5 @@ We broke down our roadmap according to many aspects of our development environme
 - [Runtime](Roadmap/Runtime)
 - [Backends](Roadmap/Backends)
 - [Tooling](Roadmap/Tooling)
-- [Formal Verification Roadmap](Roadmap/Formal Verification)
+- [Formal Verification](Roadmap/Formal Verification)
 - [Economic Optimization](Roadmap/Economic Optimization)

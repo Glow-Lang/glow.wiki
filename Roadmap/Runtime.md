@@ -23,5 +23,10 @@ see his [LambdaConf 2018 presentation](https://youtu.be/fH51qhI3hq0).
 
 ### Software isolation and Capabilities
 - [ ] (2022) DApps to be isolated, each in their own VM
-- [ ] (2022) Compute and enforce sensible size limits on each VM.
+- [ ] (2022) Compute and enforce sensible size limits on each VM
 - [ ] (2023) Capability-based computations, with linear types
+
+### Secure Clients
+- [ ] (2025?) Work with some secure hardware providers, secure operating system developers,
+      and formal verification experts on some framework for secure applications
+      that end-users can trust.

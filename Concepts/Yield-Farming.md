@@ -4,7 +4,7 @@ Yield farming is an interesting concept made popular by many DeFi contracts on t
 It consists in rewarding users who participate in a network by distributing tokens to them,
 then distributes rewards to users who hold and stake those tokens.
 The concept is useful because it incentivizes users to partake in the network
-before the network effect kicks in, and thereby bootstraps this network effect.
+before the network effect kicks in, and can thereby help bootstrap this network effect.
 (A network effect is one in which the value of the network per participant
 increases with the number of participants.)
 

@@ -23,5 +23,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Language Design](Bibliography/Language Design)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Publishing](Bibliography/Publishing)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Tooling](Bibliography/Tooling)<br>
+<b>[Internals](Internals)</b><br>
 <b>[Other]()</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)
