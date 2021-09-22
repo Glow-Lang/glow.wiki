@@ -1,6 +1,6 @@
 # Glow Cardano Architecture
 
-**NOTE: This Document is outdated, things stated here may be wrong**
+**NOTE: This Document is outdated, things stated here may be wrong and there may be missing sections.**
 
 In particular, the architecture and component documentation needs to be updated.
 
