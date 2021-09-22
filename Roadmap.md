@@ -5,12 +5,12 @@ We will extend our system in two dimensions:
   - Horizontally into broader features that extend the expressiveness of the language and the kind of problems it can solve, from simple interactions between two participants using one token, to complex multi-asset trades across time within an unlimited pool of participants.
 
 We broke down our roadmap according to many aspects of our development environment:
-- [Language Features](Roadmap/Language Features)
-- [User Interface](Roadmap/User Interface)
-- [Developer Interface](Roadmap/Developer Interface)
-- [Wallet](Roadmap/Wallet)
-- [Runtime](Roadmap/Runtime)
-- [Backends](Roadmap/Backends)
-- [Tooling](Roadmap/Tooling)
-- [Formal Verification](Roadmap/Formal Verification)
-- [Economic Optimization](Roadmap/Economic Optimization)
+- [Language Features](Roadmap-Language-Features)
+- [User Interface](Roadmap-User-Interface)
+- [Developer Interface](Roadmap-Developer-Interface)
+- [Wallet](Roadmap-Wallet)
+- [Runtime](Roadmap-Runtime)
+- [Backends](Roadmap-Backends)
+- [Tooling](Roadmap-Tooling)
+- [Formal Verification](Roadmap-Formal-Verification)
+- [Economic Optimization](Roadmap-Economic-Optimization)
