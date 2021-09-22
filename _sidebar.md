@@ -33,4 +33,4 @@ Glow Wiki
 ### [Internals](Internals)
 
 ### [Other]()
-- [Universal CREATE2 wrapper](%7CUniversal CREATE2 wrapper)
+- [Universal CREATE2 wrapper](Universal-CREATE2-wrapper)
