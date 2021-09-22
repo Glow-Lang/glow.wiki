@@ -33,7 +33,7 @@ Glow Wiki
 ### [Internals](Internals)
 - [Gerbil Scheme](Internals-Gerbil)
 - [(DRAFT) Runtime Overview](Internals-Runtime)
-- [(DRAFT) PAB Consensus Runtime](Internals-PAB)
+- [(DRAFT) Glow Cardano Backend](Internals-PAB)
 
 ### [Other]()
 - [Universal CREATE2 wrapper](Universal-CREATE2-wrapper)
