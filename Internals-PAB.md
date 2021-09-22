@@ -4,7 +4,7 @@
 
 In particular, the architecture and component documentation needs to be updated.
 
-It is still preserved as the interaction steps are roughly correct,
+It is still preserved as the interaction steps and architecture are roughly correct,
 and it will eventually be updated when the design of Glow's PAB Backend stabilizes.
 
 If you're looking for a demo on Glow's PAB Backend,
