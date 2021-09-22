@@ -31,6 +31,8 @@ Glow Wiki
 - [Tooling](Bibliography-Tooling)
 
 ### [Internals](Internals)
+- [(DRAFT) Runtime Overview](Internals-Runtime)
+- [(DRAFT) PAB Consensus Runtime](Internals-PAB)
 
 ### [Other]()
 - [Universal CREATE2 wrapper](Universal-CREATE2-wrapper)
