@@ -1,6 +1,6 @@
 # Runtime
 
-**NOTE: This Document a work in progress, things stated here may be simply wrong or outdated**
+**NOTE: This Document a work in progress, things stated here may be simply wrong or outdated, and there may be missing sections.**
 
 For a high level overview of our runtime, look at the [Glow whitepaper](https://docs.google.com/document/d/1nBmI28yISX2HynodZnYWW0Px6re4JyYNNw2ncaFfJSg/edit#)
 
