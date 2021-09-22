@@ -31,6 +31,7 @@ Glow Wiki
 - [Tooling](Bibliography-Tooling)
 
 ### [Internals](Internals)
+- [Gerbil Scheme](Internals-Gerbil)
 - [(DRAFT) Runtime Overview](Internals-Runtime)
 - [(DRAFT) PAB Consensus Runtime](Internals-PAB)
 
