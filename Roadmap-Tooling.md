@@ -1,4 +1,4 @@
-(See also the [Developer Interface Roadmap](Roadmap%3a Developer Interface))
+(See also the [Developer Interface Roadmap](Roadmap%3a-Developer-Interface))
 
 ## Pay technical debt
 - [ ] enable trace logging in participant runtime and EVM code generator

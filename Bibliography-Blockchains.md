@@ -100,7 +100,7 @@
 * Anti-Storage: [Chia](https://www.chia.net)
 
 ## Smart Contracts
-See [Competition](/Competition) for Smart Contract languages. See particularly: [Plutus](/Competiton/Plutus), [Marlowe](/Competition/Marlowe), ...
+See [Competition](Competition) for Smart Contract languages. See particularly: [Plutus](Competiton-Plutus), [Marlowe](Competition-Marlowe), ...
 
 ### Smart Contract Background Information
 * [Smart Contracts History](https://infominer.id/bitcoin-history/smart-contracts/#smart-contract-history)

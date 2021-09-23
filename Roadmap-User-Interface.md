@@ -1,4 +1,4 @@
-(See also the [Wallet Roadmap](Roadmap/Wallet), or the [Developer Interface Roadmap](Roadmap/Developer Interface))
+(See also the [Wallet Roadmap](Roadmap-Wallet), or the [Developer Interface Roadmap](Roadmap-Developer-Interface))
 
 
 ### Sending tokens from A to B

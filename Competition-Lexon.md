@@ -9,4 +9,4 @@ Cons:
 - In the end, a bit too limited on the compute side, the logic reasoning side, the economic expressiveness side.
 - The verbosity of it all, makes abstraction difficult.
 
-See also [Actus](Competition/Actus), [CommonAccord](Competition/CommonAccord).
+See also [Actus](Competition-Actus), [CommonAccord](Competition-CommonAccord).

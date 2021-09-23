@@ -7,7 +7,7 @@ In the long run, we want all user data to be logged in a replicated non-repudiab
       IndexedDB-compatible API.
 - [ ] (2021Q4) Persist Continuations
 - [ ] (2022Q2) Distributed persistence with replication in multiple data centers
-- [ ] (2022) Encrypt all the data in databases. See also [Wallet Roadmap](Wallet Roadmap)
+- [ ] (2022) Encrypt all the data in databases. See also [Wallet Roadmap](Wallet-Roadmap)
 
 ### Reflection
 We want our runtime to use reflection in a principled way,
