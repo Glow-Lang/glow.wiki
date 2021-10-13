@@ -56,7 +56,7 @@ François-René Rideau, [“Why Developing on Blockchain is Hard—Part 1: Posti
 
 François-René Rideau, [Binding Blockchains Together With Accountability Through Computability Logic](http://github.com/alacrisio/bbtwatcl), June 2018 (with video from LambdaConf 2018)
 
-François-René Rideau, [“Legicash FaCTS: Fast Cryptocurrency Transactions, Securely”](https://j.mp/FaCTS), our original Whitepaper, released March 2018. It focused on a scaling solution that we may some day implement. Some of the underlying ideas included foundations for the techniques used in Glow.
+François-René Rideau, [“Legicash FaCTS: Fast Cryptocurrency Transactions, Securely”](https://j.mp/FaCTS), our original Whitepaper, released March 2018. It focused on a scaling solution that we may some day implement. Some of the underlying ideas included foundations for the techniques used in *Glow*.
 
 François-René Rideau, [Legicash: Binding Blockchains Together through Smart Law](https://j.mp/legicash), January 2018 (draft, never completed, never released), a document that is difficult to read, with plenty of technical ideas that explore the power and the limits of the analogy between legal contracts and smart contracts.
 

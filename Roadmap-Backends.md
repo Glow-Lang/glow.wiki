@@ -14,7 +14,7 @@ See costs at the end.
   - [x] (2020) Work on Plutus Application Framework mock blockchain
   - [ ] (2021Q3) Run on production Cardano blockchain
   - [ ] (2021Q4) Compile directly to Plutus Core
- 
+
 ### Nervos
   - [AVOUM Proposal](https://docs.google.com/document/d/12atK0oEME0y1GHo_HmqhrcZ3pQeEqB_0tFKknhsjsLY/edit)
   - [Nervos feasibility study](https://gitlab.com/mukn/nervos-avoum-feasibility-study)
@@ -32,6 +32,9 @@ Each Bitcoin fork has its own variant of Bitcoin Script, and while none of them 
 
 ### RiscV
   - [ ] Nervos
+
+### Solana
+  - [ ] Solana
 
 ### WebAsm
   - [ ] PolkaDot
@@ -55,7 +58,7 @@ Each Bitcoin fork has its own variant of Bitcoin Script, and while none of them 
   - [ ] EOS
 
 ### Centralized solutions
-Many digital assets, being centrally issued and backed, may as well be centrally managed for much reduced fees. We shall support direct execution of Glow DApps against such platforms, easy and secure deployment of these platforms for central issuers of digital assets.
+Many digital assets, being centrally issued and backed, may as well be centrally managed for much reduced fees. We shall support direct execution of *Glow* DApps against such platforms, easy and secure deployment of these platforms for central issuers of digital assets.
 
 ### Costs
 

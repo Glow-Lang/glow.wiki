@@ -2,13 +2,13 @@
 
 **NOTE: This Document a work in progress, things stated here may be simply wrong or outdated, and there may be missing sections.**
 
-For a high level overview of our runtime, look at the [Glow whitepaper](https://docs.google.com/document/d/1nBmI28yISX2HynodZnYWW0Px6re4JyYNNw2ncaFfJSg/edit#)
+For a high level overview of our runtime, look at the [*Glow* whitepaper](https://docs.google.com/document/d/1nBmI28yISX2HynodZnYWW0Px6re4JyYNNw2ncaFfJSg/edit#)
 
 ## Overview
 
 First, participants create an agreement.
 This is a specification of the interaction they are about to participate in.
-Glow then generates the code for each participant to execute the agreement,
+*Glow* then generates the code for each participant to execute the agreement,
 which they each run on their local machines.
 
 The interaction code in turn may create or use smart contracts on agreed-upon blockchains to hold each other accountable for doing their part of the agreement.
@@ -25,7 +25,7 @@ This section describes what happens leading up to runtime execution.
 
 When we first start the interaction,
 we generate a `InteractionAgreement`,
-and in the process compile the Glow contract using `start-interaction/generate-agreement`.
+and in the process compile the *Glow* contract using `start-interaction/generate-agreement`.
 This gives us information required to construct the agreement,
 such as `interaction`, `interaction-info`, expected `parameters` and so on.
 
@@ -66,7 +66,7 @@ otherwise we will be the passive one.
 You can see:
 `run-active-code-block` / `run-passive-code-block` for actual implementation of running active / passive code blocks.
 
-*Note: For the demarcation of code blocks for participants, you can read the [Glow whitepaper Appendix B](https://docs.google.com/document/d/1nBmI28yISX2HynodZnYWW0Px6re4JyYNNw2ncaFfJSg/edit#heading=h.q5pwb5iqbzuw) for design or look at the `checkpointify` compiler pass for its implementation.*
+*Note: For the demarcation of code blocks for participants, you can read the [*Glow* whitepaper Appendix B](https://docs.google.com/document/d/1nBmI28yISX2HynodZnYWW0Px6re4JyYNNw2ncaFfJSg/edit#heading=h.q5pwb5iqbzuw) for design or look at the `checkpointify` compiler pass for its implementation.*
 
 ### Active Participant: First Execution Step (Contract & Handshake creation)
 
@@ -86,9 +86,9 @@ During the first execution step, the Active Participant does the following:
     - Contract agreement is unchanged.
     - The deployed contract is correctly configured, via ContractConfig.
     - The data that should be published by the first active participant is published.
-  
+
     You can look at the `AgreementHandshake` type to see the precise data provided.
-  
+
 1. Transition into Passive Participant at the next code block, waiting for updates to the contract state.
 
 At this point,
@@ -96,7 +96,7 @@ we are waiting for other participants to join and start their side of the intera
 This is described in the following section,
 where the handshake generated above is sent off-chain to other participants,
 such that they can synchronize their Runtime with the contract and the other participants.
-  
+
 ### Passive Participant: First Execution Step (Agreement Handshake)
 
 Implemented in `runtime/participant-runtime/run-passive-code-block/handshake`.
@@ -112,7 +112,7 @@ During the first execution step, the Passive Participant does the following:
 
     This is done by reconstructing the transaction message for deploying the contract,
     and comparing it with the `contract-config`.
-    
+
 After this point,
 if the interaction protocol is done for the current participant,
 we will exit,
@@ -143,7 +143,7 @@ These emitted under the hood with the `LOG` command.
 TODO mention `evm-runtime.md` functions where this is wired up.
 
 1. Extract the block we should watch events from.
-1. Start `watch`ing for emitted LOGs. 
+1. Start `watch`ing for emitted LOGs.
 1. Examine the LOG object after timeout:
 
     - If no LOG objects emitted we have timed out. We claim the escrowed funds.

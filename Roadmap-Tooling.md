@@ -16,7 +16,7 @@
 - [ ] Fix gxpkg for interactive manual build [G#590](https://github.com/vyzo/gerbil/issues/590)
 
 ### Compiler Passes
-- [ ] Complete the parser so all tests can work from Glow source
+- [ ] Complete the parser so all tests can work from *Glow* source
   + [ ] Pattern Matching, more complex patterns
 - [ ] abstract participant runtime and on-chain code generator
 - [ ] code gen as much of gerbil-cardano as possible with TemplateHaskell

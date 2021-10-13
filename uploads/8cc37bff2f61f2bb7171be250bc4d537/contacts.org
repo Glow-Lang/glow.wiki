@@ -2,7 +2,7 @@
 
 This document attempts to lay out my current understanding, which is almost
 certainly wrong in many particulars, of the state of contacts & identities
-in Glow/GloUI, and where we would like to get to by the end of June 2021.
+in *Glow*/GloUI, and where we would like to get to by the end of June 2021.
 Please feel free to comment or edit directly with corrections, questions,
 clarifications, etc.
 

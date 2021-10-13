@@ -1,4 +1,4 @@
-### Automatically Derived High-level Properties Original to Glow
+### Automatically Derived High-level Properties Original to *Glow*
 - [ ] *Balance*: The amount in sub-accounts of an interaction at the end of the interaction is 0.
 - [ ] *Non-negativity*: Amounts of assets in any account or sub-account are always non-negative.
 - [ ] *No Overflow*: Integer operations never overflow on the happy path, and inputs that might cause overflow are trapped rather than left to cause unhappy behavior.
@@ -28,7 +28,7 @@ These ought to be consequences of the above already:
 - [ ] No withdrawal during the first transaction, or the recipient got something for nothing,
       that the first participant loses.
 
-### Logic Model for User-Defined High-level Properties Original to Glow
+### Logic Model for User-Defined High-level Properties Original to *Glow*
 The programmer may specify additional application-dependent invariants of his own to the interaction.
 - [ ] Concurrent Tree Logic
 - [ ] Epistemic Logic

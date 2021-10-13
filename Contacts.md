@@ -2,7 +2,7 @@
 
 This document attempts to lay out my current understanding, which is almost
 certainly wrong in many particulars, of the state of contacts & identities
-in Glow/GloUI, and where we would like to get to by the end of June 2021.
+in *Glow*/GloUI, and where we would like to get to by the end of June 2021.
 Please feel free to comment or edit directly with corrections, questions,
 clarifications, etc.
 
@@ -155,7 +155,7 @@ or a stand-alone GUI?
 ### Migrations
 
 In any scenario except the one where we continue to use the current LevelDB
-storage, we will have the issue of whether and how to migrate current Glow
+storage, we will have the issue of whether and how to migrate current *Glow*
 contacts to the new system. My feeling is that it should be automatic, but
 that implementing it is a lower priority than essentially all other features.
 

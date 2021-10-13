@@ -1,11 +1,12 @@
 [Agoric](https://agoric.com) is Mark Miller's take on a smart contract language:
 [E-rights](https://erights.org/) over ocaps over vats over (blockchain, solo, quorum, etc.).
 
-While Agoric's approach is similar to Glow's in some ways (abstraction, layering),
+While Agoric's approach is similar to *Glow*'s in some ways (abstraction, layering),
 in other ways, it is very different in ways that inspire me doubt:
-1. Agoric is object-oriented when Glow is functional,
+1. Agoric is object-oriented when *Glow* is functional,
 which will make it harder to prove correctness of programs;
-2. Agoric requires three complex layers of abstraction *before* they can even start writing DApps, whereas Glow is useful at each simple layer of abstraction, for a growing set of DApps;
+2. Agoric requires three complex layers of abstraction *before* they can even start writing DApps,
+whereas *Glow* is useful at each simple layer of abstraction, for a growing set of DApps;
 3. Agoric is retrofitting a previous model (E) on top of blockchains,
 rather than trying to seek what the essence of either blockchains or DApps is;
 4. their vats provide isolation against process or network errors

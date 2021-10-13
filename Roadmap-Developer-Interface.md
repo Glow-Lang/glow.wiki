@@ -8,8 +8,8 @@
 ### Editing
 - [ ] (2021-06) Text Editor plus buttons/forms for actions below [2d]
   - [ ] Save / Load
-- [ ] (2021-05) API for writing UIs to Glow DApps [5d]
-  - The network interaction is specified using Glow
+- [ ] (2021-05) API for writing UIs to *Glow* DApps [5d]
+  - The network interaction is specified using *Glow*
   - The UI is written in Scheme or JS
 - [ ] (2021-05) Gerbil Scheme REPL based on https://gambitscheme.org/try on which to run interactions [5d]
 - [ ] Syntax highlighting

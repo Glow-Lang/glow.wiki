@@ -1,13 +1,13 @@
-# Glow Cardano Architecture
+# *Glow* Cardano Architecture
 
 **NOTE: This Document is outdated, things stated here may be wrong and there may be missing sections.**
 
 In particular, the architecture and component documentation needs to be updated.
 
 It is still preserved as the interaction steps and architecture are roughly correct,
-and it will eventually be updated when the design of Glow's PAB Backend stabilizes.
+and it will eventually be updated when the design of *Glow*'s PAB Backend stabilizes.
 
-If you're looking for a demo on Glow's PAB Backend,
+If you're looking for a demo on *Glow*'s PAB Backend,
 see [instructions](https://github.com/Glow-Lang/glow/tree/master/cardano#running-the-demo-interaction-buy-signature) instead.
 
 ## Top level overview
@@ -25,9 +25,9 @@ see [instructions](https://github.com/Glow-Lang/glow/tree/master/cardano#running
 
 ---- Libraries
 ├── util.ss           # Various utility functions: request builders, conversion functions
-├── haskell/          # Plutus Contract support for Glow DApps
-├── haskell-types/    # Glow type definitions for Haskell counterparts
-├── poo-extensions.ss # Provides gerbil-poo type synonyms for primitive haskell counterparts. 
+├── haskell/          # Plutus Contract support for *Glow* DApps
+├── haskell-types/    # *Glow* type definitions for Haskell counterparts
+├── poo-extensions.ss # Provides gerbil-poo type synonyms for primitive haskell counterparts.
                       # Used for gerbil-scheme codegen (haskell/),
                       # Used to create more complex types in haskell-types/
 
@@ -65,11 +65,11 @@ Scripts for transactions, wallets, contracts and PAB initialization.
 
 ---- Library
 ├── lib
-│   ├── Client.hs         # Glow contract definition
+│   ├── Client.hs         # *Glow* contract definition
 │   ├── CodeGen.hs        # Pretty Printer for Gerbil Types.
-│   ├── Contract.hs       # Plutus Runtime for Glow on-chain code. Contains evaluator, state transition logic.
-│   ├── Parser.hs         # Parser for Glow contract SExpr -> Haskell Types
-│   ├── Types.hs          # Haskell contract types corresponding to Glow DApp constructs
+│   ├── Contract.hs       # Plutus Runtime for *Glow* on-chain code. Contains evaluator, state transition logic.
+│   ├── Parser.hs         # Parser for *Glow* contract SExpr -> Haskell Types
+│   ├── Types.hs          # Haskell contract types corresponding to *Glow* DApp constructs
 │   ├── Util.hs           # NOT USED: Utils for script sizes
 │   └── ExampleContracts/ # NOT USED: Example Plutus contracts
 
@@ -110,9 +110,9 @@ This calls `run-all-servers` which under the hood calls `plutus-scb all-servers`
   a. Initialize the contract - uses `glow-contract:create`, passes in `header`, `body`, `initial-var-map`.
   b. Runs buyer interaction step - uses `glow-contract:move`, passes in `empty-var-map`.
   c. Runs seller interaction step - uses `glow-contract:move`, passes in `seller-var-map`.
-  
+
 NOTE: Look at `Client.hs` for endpoint definitions.
-  
+
 ### smart-contract-backend
 
 1. Defines `glow-contract:create`.
@@ -127,7 +127,7 @@ NOTE: Look at `Client.hs` for endpoint definitions.
     , timeout: ... // How long we should wait before timing out. TODO: Is this supported??
     }
     ```
-    
+
     FIXME: This looks incorrect. `CreateParams` is defined as:
     ```
     (define-type CreateParams
@@ -144,7 +144,7 @@ NOTE: Look at `Client.hs` for endpoint definitions.
 2. Defines `glow-contract:move`.
 
     This sends a post request to: `"/api/contract/<contract-uuid>/endpoint/move"`
-    
+
     JSON body:
     ```json
     { variableMap: ... // required parameters for this interaction step
@@ -156,15 +156,15 @@ NOTE: Look at `Client.hs` for endpoint definitions.
 
 1. Send in post request to `create` endpoint.
 
-2. GlowContract is used to represent the contract code. 
+2. `GlowContract` is used to represent the contract code.
 
     ```haskell
     type GlowContract = Map ExecutionPoint ([Statement], Maybe ExecutionPoint)
     ```
-    
+
     FIXME: Our `glow-contract:create` function needs to be updated to
     produce our contract in this form (as a json object to be posted to `create`).
-   
+
 
 ## Plutus Contract section
 
@@ -182,29 +182,29 @@ NOTE: Look at `Client.hs` for endpoint definitions.
 2. Defines the endpoints: `create`, `move`, `wait`.
 
     This are the endpoints we are posting to from the Interface section above.
-    
+
 3. Defines route handlers.
 
   - `createContract`
-  
+
       a. Converts params into `GlowDatum`.
       b. Uses `awaitSlot` to wait until slot is reached. Returns current slot.
          TODO: Currently hardcoded to be 0. Perhaps it should be the upcoming slot?
       c. Initializes state machine: `SM.runInitialise` with the `GlowDatum`, payment.
       d. Execute first step, at entrypoint `begin`.
-      
+
   - `executeMove`
-  
+
       a. Advance the state machine using `SM.runStep`, with:
           - SM.StateMachineInstance GlowDatum GlowRedeemer (TODO: what is this??)
           - entrypoint
           - variableMap
       b. Return new datum.
-      
+
 ### Contract
 
 We use [`GlowStateMachine`](https://plutus-pioneer-program.readthedocs.io/en/latest/pioneer/week7.html)
-under the hood. 
+under the hood.
 
 We define the necessary interface methods:
 
@@ -218,10 +218,10 @@ smCheck = \_datum _redeemer _ctx -> True -- Not needed,
 
 #### Transition logic
 
-TODO: State transition diagram for Glow runtime.
+TODO: State transition diagram for *Glow* runtime.
 
 1. Looks up and verifies entrypoint
-2. Extracts code section to run, exitpoint (i.e. next entrypoint) 
+2. Extracts code section to run, exitpoint (i.e. next entrypoint)
 3. Run code section
 
 ## CodeGen.hs

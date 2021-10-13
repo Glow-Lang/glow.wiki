@@ -1,4 +1,4 @@
-How best to design a VM for Glow?
+### How best to design a VM for *Glow*?
 
 We want a VM that we will use for both consensus-side and client-side software.
 Or rather, the two will have a common core, plus specific extensions for capabilities present
@@ -18,7 +18,7 @@ that uses a mix of off-chain communication plus direct-style consensus.
 Also, we will implement the client-side VM interpreter in such a way that
 we persist continuations and any external communication uses 2 phase commit
 so you can't send anything before the continuation that sends is committed.
-Then, we will implement a subset of Scheme and/or a superset of Glow on top of that VM.
+Then, we will implement a subset of Scheme and/or a superset of *Glow* on top of that VM.
 We could call that persistent Scheme `gloss`.
 
 We need to provide a guarantee that continuations as persisted in the database

@@ -8,5 +8,5 @@ Pros:
 Cons:
 - Juvix developers seem to have no idea what are the interesting things to prove about contracts.
   But they do have an interesting framework for "validity predicates".
-- Juvix has no notions about the adversarial aspect of interactions, that is central to Glow.
-- Unlike Glow, Juvix doesn't currently seem to output client and server code.
+- Juvix has no notions about the adversarial aspect of interactions, that is central to *Glow*.
+- Unlike *Glow*, Juvix doesn't currently seem to output client and server code.
