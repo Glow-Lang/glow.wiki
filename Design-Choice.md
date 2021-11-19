@@ -3,7 +3,7 @@ wherein one of many different kinds of events can happen,
 sent by one of many kinds of participants?
 
 NB: For the economic considerations involved in implementing such choice,
-see also [Incentives](Incentives).
+see also [Incentives](https://github.com/Glow-lang/glow/wiki/Design-Incentives ).
 
 Here are a few possibilities for choice syntax:
 - Imperative style, that I'd strongly like to avoid: `switch (getEvent()) { ... }`
