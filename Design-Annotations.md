@@ -1,5 +1,5 @@
 How best to enrich the core lambda calculus with annotations for
-the multiparty computation and/or economic aspects of the language?
+the multi-party computation and/or economic aspects of the language?
 
 Indeed, some entities, like participants and assets, are treated specially
 by the compiler's code generator and logic model generator.
