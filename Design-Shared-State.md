@@ -6,8 +6,8 @@ and/or its own (set of) contract cell(s) on Ethereum or Tezos.
 
 How do we express shared state in the language?
 - The imperative way, as in Solidity, is possible, but it's also
-  what I'm trying to avoid and improve upon.
-- I want a pure linear approach that matches the UTXO model.
-  I like that in Nervos they distinguish between inputs,
+  what we're trying to avoid and improve upon.
+- We want a pure linear approach that matches the UTXO model.
+  We like that in Nervos they distinguish between inputs,
   that are consumed and "dependencies" (or deps), that aren't;
   see also mutable vs immutable references in Rust.
