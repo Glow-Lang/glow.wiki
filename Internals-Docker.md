@@ -1,5 +1,6 @@
 Here is the painful manual process by which I currently update our docker image for CI.
-It needs to be further automated, or replaced by something else entirely, possibly guix.
+It needs to be further automated, or replaced by something else entirely, possibly based on Guix,
+assuming we have a good enough Linux container story for Guix on Mac (maybe via snapcraft?).
 
 ### Checkout your code as per the expectations of update-gerbil-nix-recipe
 
@@ -74,7 +75,7 @@ will trigger an even more expensive rebuild of everything.
 You can test your nix build now, though the make-docker-image script
 will automatically do it for you later if you don't:
 ```
-nix-env -f $nixpkgs -iA gambit-unstable gerbil-unstable.buildInputs gerbilPackages-unstable
+nix-env -f $nixpkgs -iA gambit-unstable gerbil-unstable gerbilPackages-unstable
 ```
 
 ### Commit your changes to nixpkgs
@@ -118,7 +119,8 @@ Finally, I rebase interactively with
 git rebase -i new-globase
 ```
 
-Where the `new-globase` was recently updated from the nixpkgs `master` or `nixpkgs-unstable`.
+Where the `new-globase` was recently updated from the nixpkgs `master` or `nixpkgs-unstable`,
+and its commit will also become that `current-globase` after successful update.
 
 In that interactive rebase, I will first replace the `pick` prefixes of updates with `s` of `f`
 depending on whether or not (respectively) the date for the package has changed,
