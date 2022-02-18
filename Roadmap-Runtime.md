@@ -22,7 +22,7 @@ see his [LambdaConf 2018 presentation](https://youtu.be/fH51qhI3hq0).
       for automatic working graph extraction.
 
 ### Software isolation and Capabilities
-- [ ] (2022) DApps to be isolated, each in their own VM
+- [ ] (2022) DApps to be isolated, each in their own VM — if possible reuse infrastructure from [Spritely](https://SpritelyProject.org), [Agoric](https://Agoric.com), [GuixSD](https://guix.gnu.org/) and/or [Qubes](https://www.qubes-os.org/).
 - [ ] (2022) Compute and enforce sensible size limits on each VM
 - [ ] (2023) Capability-based computations, with linear types
 
