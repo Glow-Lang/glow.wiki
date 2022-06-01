@@ -33,10 +33,10 @@
   [New Bitcoin Cash Opcode Shows an Onchain Game of Chess is Possible](https://news.bitcoin.com/new-bitcoin-cash-opcode-shows-an-onchain-game-of-chess-is-possible/)
 
 ### Ethereum
-* EVM 101: 
+* EVM 101:
   [Deconstructing a solidity contract](https://blog.zeppelin.solutions/deconstructing-a-solidity-contract-part-ii-creation-vs-runtime-6b9d60ecb44c),
-  [EVM illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf). 
-* Specifications: 
+  [EVM illustrated](https://takenobu-hs.github.io/downloads/ethereum_evm_illustrated.pdf).
+* Specifications:
   [Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf),
   [KEVM: Semantics of EVM in K](https://github.com/kframework/evm-semantics),
   [Jello Paper](https://jellopaper.org/evm/),
