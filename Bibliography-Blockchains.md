@@ -44,6 +44,7 @@
   [opcodes / memory layout cheatlist](https://ethereum.stackexchange.com/questions/119/what-opcodes-are-available-for-the-ethereum-evm),
   [memory layout](https://docs.soliditylang.org/en/v0.8.4/internals/layout_in_storage.html).
 * Tooling:
+  [Remix debugger](https://remix.ethereum.org/),
   [EVM decompiler by EtherVM](https://ethervm.io/decompile),
   [Consensys Labs' Ethereum developer tools list](https://github.com/ConsenSysLabs/ethereum-developer-tools-list),
   [Solium, linter and formatter for Solidity](https://github.com/duaraghav8/solium),

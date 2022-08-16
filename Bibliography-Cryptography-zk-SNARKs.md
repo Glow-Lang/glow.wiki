@@ -14,6 +14,7 @@
 
 ## Languages
 
+* Lurk: [lurk-rs](https://github.com/lurk-lang/lurk-rs), [Lurk (Lisp)](https://github.com/lurk-lang/lurk)
 * [Snarky](https://o1-labs.github.io/snarky/) by O(1)labs
 * [Juvix uses Plonk](https://research.metastate.dev/on-plonk-and-plookup/)
 

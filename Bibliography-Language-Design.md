@@ -21,6 +21,13 @@
 ### Documentation
 * [The documentation system, by David Laing](https://documentation.divio.com/)
 
+## Object Capabilities
+* [Spritely](https://SpritelyProject.org/)
+* [E](https://erights.org/)
+* [Agoric](https://agoric.com/)
+* Is there a CapTP that works, and separates the semantic layer from the transport layer?
+  My transport layer must be, beyond TLS, any combination of: TCP, UDP, IPv4, IPv6, NAT-traversing, encrypted, authenticated, onion-routed, packet-mixed, anti-spammed, pubsub, broadcast, multicast, compressed, anonymized, virtualized, pigeon-carried, decentralized, etc.
+
 ## To Sort
 * [Loyc](http://loyc.net/), Language-of-your-choice
 * [Obliq](https://en.wikipedia.org/wiki/Obliq) had an interesting type-system for its objects, maybe relevant.

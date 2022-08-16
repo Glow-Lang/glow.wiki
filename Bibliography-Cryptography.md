@@ -6,7 +6,7 @@ Not Blockchain-centric
 
 ### Multisig
 * [Schnorr signatures](https://blog.chain.link/threshold-signatures-in-chainlink/) are O(1) space-efficient but take O(n³) messages so only scale to a few participants, though it looks like Zcash's [FROST](https://blog.coinbase.com/frost-flexible-round-optimized-schnorr-threshold-signatures-b2e950164ee1) variant might solve the latter issue.
-* BLS signatures are slightly more expensive to check but only take O(n) messages and so scale to larger number of participants. --- see what Chainlink does about it.
+* [BLS signatures](https://en.wikipedia.org/wiki/BLS_digital_signature) are slightly more expensive to check but only take O(n) messages and so scale to larger number of participants. --- see what Chainlink does about it.
 * [Threshold-optimal DSA/ECDSA signatures and an application to Bitcoin wallet security](https://eprint.iacr.org/2016/013.pdf)
 * Q: can we efficiently *reshuffle* a same multisig key with a thousand members,
   such that the old committee has no advantage with the new committee?
