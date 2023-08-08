@@ -28,4 +28,4 @@ You can also follow us on
 [Facebook](https://facebook.com/MuKnSys/),
 [Telegram](https://t.me/mukn_io),
 [LinkedIn](https://linkedin.com/company/mukn-io/),
-[Youtube](https://www.youtube.com/playlist?list=PLiEa4i6H-qcdosr5x1jPkGJRUVPB1GOlL).
+[YouTube](https://www.youtube.com/playlist?list=PLiEa4i6H-qcdosr5x1jPkGJRUVPB1GOlL).
